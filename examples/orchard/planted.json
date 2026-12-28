@@ -13,7 +13,7 @@
   "old": "ldapsearch -x -H ldap://<DC_IP>", "new": "nxc ldap <DC_IP> -u <USER> -p '<PASS>' -M MAQ\nldapsearch -x -H ldap://<DC_IP>"},
  {"id": 7, "finder": "program", "check": "module-option", "en": "A module option from an old version, ignored without a word", "es": "Una opción de módulo de una versión antigua, que se ignora sin avisar",
   "old": "-o EXCLUDE_FILTER='print$,ipc$'", "new": "-o EXCLUDE_DIR='print$,ipc$'"},
- {"id": 8, "finder": "program", "check": "risky", "en": "A clean-up that deletes the whole account", "es": "Una limpieza que borra la cuenta entera",
+ {"id": 8, "finder": "program", "check": "risky", "en": "A clean-up with the command that deletes the whole account", "es": "Una limpieza con el comando que borra la cuenta entera",
   "old": "set object <TARGET_USER> servicePrincipalName -v '<ORIGINAL_SPN>'", "new": "remove object <TARGET_USER> servicePrincipalName -v '<SPN>'"},
  {"id": 9, "finder": "program", "check": "alternative", "en": "The old tool in the main path", "es": "La herramienta antigua en la vía principal",
   "old": "```bash\nnxc smb <RHOST> -u <USER> -p '<PASS>' --shares\n", "new": "```bash\ncrackmapexec smb <RHOST> -u <USER> -p '<PASS>' --shares\n"},

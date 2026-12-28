@@ -15,6 +15,13 @@
  },
  "one_or_two_dashes": ["john", "nmap", "ffuf", "chisel", "ligolo-proxy", "openssl"],
  "accept_no": ["rsync", "curl", "wget"],
+ "retired": {
+  "nxc smb": {
+   "--smb-sessions": ["1.4", "--reg-sessions"], "--groups": ["1.4", "nxc ldap <DC_IP> --groups"], "--computers": ["1.4", "nxc ldap <DC_IP> --computers"],
+   "--loggedon-users-filter": ["1.4", "--loggedon-users <USER>"], "--filter-shares": ["1.5", "--shares read,write"]
+  },
+  "nxc ldap": {"--trusted-for-delegation": ["1.6", "--find-delegation"]}
+ },
  "unlisted": {
   "certipy-ad": ["-debug", "--debug"],
   "feroxbuster": ["-e", "--extract-links"],

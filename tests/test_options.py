@@ -8,7 +8,7 @@ from support import ROOT
 import collect_help
 from misfirelib import shell
 from misfirelib.document import Document
-from misfirelib.helpdb import HelpDB
+from misfirelib.helpdb import HelpDB, at_least
 
 DB = HelpDB()
 
@@ -84,7 +84,28 @@ class RealTools(unittest.TestCase):
 
     def test_suggestions(self):
         result = DB.check(shell.parse("nxc smb <RHOST> --sessions", "bash", 1)[0])
-        self.assertIn("--smb-sessions", result.problems[0].near)
+        self.assertEqual(result.problems[0].near[0], "--reg-sessions")
+
+    def test_an_option_that_is_accepted_and_does_nothing(self):
+        """NetExec 1.4 kept --smb-sessions only to say that it was removed. The help screen does not tell."""
+        self.assertEqual(check("nxc smb <RHOST> -u <USER> -p x --smb-sessions"), ("problem", [("retired", "--smb-sessions")]))
+        self.assertEqual(check("netexec smb <RHOST> -u <USER> -p x --groups 'Domain Admins'")[0], "problem")
+        self.assertEqual(check("nxc smb <RHOST> --shares --filter-shares READ")[0], "problem")
+        self.good("nxc ldap <DC_IP> -u <USER> -p x --groups", "nxc smb <RHOST> -u <USER> -p x --reg-sessions", "nxc smb <RHOST> --shares read,write")
+        self.assertNotEqual(check("crackmapexec smb <RHOST> -u <USER> -p x --groups")[0], "problem")
+        for tool, options in DB.retired.items():            # what it recommends has to work
+            for _, use in options.values():
+                self.good(use if use.startswith("nxc") else f"{tool} <RHOST> -u <USER> -p x {use}")
+
+    def test_retired_since_a_version(self):
+        """--trusted-for-delegation works in the 1.5.1 that Kali has. In 1.6 it does not."""
+        self.good("nxc ldap <DC_IP> -u <USER> -p x --trusted-for-delegation")
+        self.assertEqual([at_least(*v) for v in (("1.5.1-0kali2", "1.4"), ("1.3.0", "1.4"), ("1.6.0", "1.6"), ("", "1.4"), (None, "1.4"))], [True, False, True, True, True])
+        with tempfile.TemporaryDirectory() as folder:
+            for version, status in (("1.6.0", "problem"), ("1.3.0", "ok")):
+                pathlib.Path(folder, "mine.json").write_text(json.dumps({"tools": {"nxc": {**DB.tools["nxc"], "version": version}}}), encoding="utf-8")
+                self.assertEqual(HelpDB(folder).check(shell.parse("nxc ldap <DC_IP> --trusted-for-delegation", "bash", 1)[0]).status, status)
+                self.assertEqual(HelpDB(folder).check(shell.parse("nxc smb <DC_IP> --smb-sessions", "bash", 1)[0]).status, status)
 
     def test_mistakes_of_real_notes(self):
         """36 commands that earlier audits by a language model had passed as good."""

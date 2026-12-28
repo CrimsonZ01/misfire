@@ -17,7 +17,7 @@ Claude writes and fixes, but it does not decide when a module is finished.
 
 | Group | Examples |
 |---|---|
-| Commands | An option, subcommand, module or argument that does not exist. An option an old version had, ignored now without a word. A clean-up that deletes the whole object |
+| Commands | An option, subcommand, module or argument that does not exist. An option an old version had, ignored now without a word, or still accepted and doing nothing. A clean-up that deletes the whole object |
 | Evidence | A command nobody has run and no help backs, presented as if it were sure |
 | Placeholders | Used and not defined, defined twice, or wrong once filled in: `DC=<DOMAIN_DN>` becomes `DC=DC=north` |
 | Lab names | Addresses, hashes, domains, flags, and any name you or Claude marked as belonging to the lab, also inside `<...>` |

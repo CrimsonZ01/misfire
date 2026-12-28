@@ -51,7 +51,7 @@ class Finding:
         values = {k: v[lang] if isinstance(v, dict) else v for k, v in self.values.items()}
         said = text.message(self.code, lang, values)
         if self.near:
-            said += f" {text.word('did you mean', lang)}: " + ", ".join(f"`{n}`" for n in self.near[:4]) + "."
+            said += f" {text.word('use instead' if self.code in ('retired', 'module-removed') else 'did you mean', lang)}: " + ", ".join(f"`{n}`" for n in self.near[:4]) + "."
         return said
 
     def as_dict(self, lang):

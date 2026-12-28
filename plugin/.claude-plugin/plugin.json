@@ -1,7 +1,7 @@
 {
   "name": "misfire",
   "displayName": "Misfire",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn cybersecurity course material and your own writeups into reusable notes, and audit them with a checker that does not trust the model: options that do not exist, lab names left behind, undefined placeholders and clean-up steps that delete the wrong thing.",
   "author": { "name": "CrimsonZ01", "url": "https://github.com/CrimsonZ01" },
   "homepage": "https://github.com/CrimsonZ01/misfire",

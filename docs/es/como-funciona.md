@@ -17,7 +17,7 @@ Claude redacta y corrige, pero no decide cuándo está terminado un módulo.
 
 | Grupo | Ejemplos |
 |---|---|
-| Comandos | Una opción, un subcomando, un módulo o un argumento que no existe. Una opción de una versión antigua que ahora se ignora sin avisar. Una limpieza que borra el objeto entero |
+| Comandos | Una opción, un subcomando, un módulo o un argumento que no existe. Una opción de una versión antigua que ahora se ignora sin avisar, o que se acepta y ya no hace nada. Una limpieza que borra el objeto entero |
 | Respaldo | Un comando que nadie ha ejecutado y que ninguna ayuda respalda, presentado como seguro |
 | Placeholders | Usados sin definir, definidos dos veces o mal al rellenarlos: `DC=<DOMAIN_DN>` queda como `DC=DC=north` |
 | Nombres del laboratorio | Direcciones, hashes, dominios, flags y cualquier nombre que tú o Claude hayáis marcado como del laboratorio, también dentro de `<...>` |

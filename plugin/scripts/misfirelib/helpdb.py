@@ -22,6 +22,12 @@ def read_json(name):
         return json.load(f)
 
 
+def at_least(version, since):
+    """True for the same version or a later one, and when the version is not known."""
+    have = [int(n) for n in re.findall(r"\d+", (version or "").split("-")[0])]
+    return not have or have >= [int(n) for n in since.split(".")]
+
+
 class Problem:
     """Something in a command that its tool does not have."""
     def __init__(self, kind, what, near=()):
@@ -41,6 +47,7 @@ class HelpDB:
         self.any_dash = set(names["one_or_two_dashes"])
         self.unlisted = names["unlisted"]                   # they work and their help does not say so: read in the source
         self.minus_no = set(names["accept_no"])             # --no-X turns off any --X
+        self.retired = names["retired"]                     # still accepted and they do nothing: only the source says so
         self.tools, self.cmdlets, self.origin = {}, {}, {}
         self.newer, self.newer_modules = {}, {}             # what NetExec and Impacket have added since that Kali
         files = sorted(glob.glob(os.path.join(DATA, "help-*.json")))
@@ -147,9 +154,13 @@ class HelpDB:
         if pages[""]["subcommands"] and not path and not problems:
             return Result("unknown", tool=key, version=entry.get("version", ""))    # "nxc <PROTO> ..." could be any of them
         slash = {o.lstrip("/+-") for o in valid} if sum(o[0] == "/" for o in valid) > 5 else set()
+        retired = {o: use for o, (since, use) in self.retired.get(" ".join([key] + path), {}).items() if at_least(entry.get("version"), since)}
         options = cmd.options()
         if not problems:
             for option, value in options:
+                if option in retired:
+                    problems.append(Problem("retired", option, [retired[option]]))
+                    continue
                 if option in ("-h", "--help") or self._has(option, valid, slash) or (option[0] in "+/" and not slash):    # without them, /x is a path
                     continue
                 if key in self.minus_no and option.startswith("--no-") and "--" + option[5:] in valid:
@@ -157,7 +168,7 @@ class HelpDB:
                 if key in self.any_dash and self._has("-" + option if option[1] != "-" else option[1:], valid, slash):
                     continue
                 if complete and len(valid) >= 3:
-                    pool = [o for o in valid if len(o) > 2]
+                    pool = [o for o in valid if len(o) > 2 and o not in retired]
                     problems.append(Problem("option", option, difflib.get_close_matches(option, pool, 2, 0.6)))
             problems += self._modules(entry, path, cmd)
             problems += [] if problems else self._arguments(pages.get(" ".join(path)), path, cmd)
