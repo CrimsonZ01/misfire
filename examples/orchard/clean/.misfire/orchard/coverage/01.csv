@@ -1,0 +1,8 @@
+file,heading,kind,target,role,status,note
+01_Shares.md,Shares,theory,1. Passwords forgotten in shares,main,integrated,
+01_Shares.md,Shares: the password of a service account in a backup script,writeup,1. Passwords forgotten in shares,main,adapted,
+02_Service Accounts.md,Service accounts,theory,2. From GenericWrite to a password,main,integrated,
+02_Service Accounts.md,Service accounts: from GenericWrite to a password,writeup,2. From GenericWrite to a password,main,adapted,
+99_Module Walkthrough.md,Question 1,walkthrough,Annex A — Listing shares with CrackMapExec,alternative,adapted,
+99_Module Walkthrough.md,Question 2,walkthrough,Annex A — The same from Windows with PowerView,alternative,adapted,The notes restore the original SPN instead of clearing the attribute
+01_Shares and Service Accounts.md,Cheatsheet: Shares and Service Accounts,cheatsheet,1. Passwords forgotten in shares,support,integrated,

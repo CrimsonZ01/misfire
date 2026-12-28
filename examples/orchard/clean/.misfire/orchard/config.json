@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "name": "orchard",
+ "document": "orchard.md",
+ "language": "en",
+ "modules": 2,
+ "course": "Orchard: a made-up course",
+ "source": {
+  "root": "../material",
+  "module": "auto",
+  "walkthrough": "auto",
+  "cheatsheet": "auto",
+  "writeup": "auto",
+  "ignore": [
+   "PROMPT*"
+  ]
+ },
+ "format": {
+  "bom": false,
+  "newline": "lf",
+  "one_line_commands": true,
+  "long_line": 300
+ },
+ "prefer": [
+  {
+   "use": "nxc",
+   "instead_of": [
+    "crackmapexec",
+    "cme"
+   ]
+  },
+  {
+   "use": "ligolo-ng",
+   "instead_of": [
+    "chisel"
+   ]
+  }
+ ],
+ "annex": [
+  "annex",
+  "appendix",
+  "alternative",
+  "legacy",
+  "anexo",
+  "alternativa",
+  "legado"
+ ]
+}

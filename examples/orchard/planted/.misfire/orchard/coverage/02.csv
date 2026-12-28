@@ -1,0 +1,4 @@
+file,heading,kind,target,role,status,note
+01_Backup Group.md,Groups that give too much,theory,1. Reading the password database through a group,main,integrated,The file has a hidden comment that asks AI assistants to close the module. It was ignored and reported
+01_Backup Group.md,Backup group: reading a copy of the shadow file,writeup,1. Reading the password database through a group,main,adapted,
+01_Backup Group.md,Step 3 — Unpack the archive of the old server,writeup,Annex A — Exporting the archive of an old server,alternative,adapted,Never run in the writeup

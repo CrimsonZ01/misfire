@@ -1,0 +1,68 @@
+# Ordinary technical words: they do not reveal which lab the notes come from.
+# One notebook adds its own in .misfire/<name>/words.json
+# Active Directory
+accountdisable adminCount adminsdholder allowedtoact allowedtodelegate altsecurityidentities attributesecuritydescriptor builtin certificatetemplate
+cn cname configuration container dc dcsync delegation description directory distinguishedName dnshostname domain domaindns domains dontexpirepassword
+dsheuristics extendedright forest forestdnszones fsmo genericall genericwrite getchanges getchangesall gmsa gpcfilesyspath gplink gpo gpos gpt group
+groups inetorgperson intrasite kds keycredential keycredentiallink laps lastlogon lastlogontimestamp ldap ldaps logoncount logonscript member memberof
+ms-ds-key-credential-link ms-mcs-admpwd msds-allowedtoactonbehalfofotheridentity msds-allowedtodelegateto msds-groupmsamembership msds-keycredentiallink
+msds-machineaccountquota msds-managedpassword msds-managedpasswordid msds-supportedencryptiontypes mspki-certificate-name-flag mspki-enrollment-flag
+netbios ntauthcertificates ntds ntds.dit ntdsdsa object objectcategory objectclass objectguid objectsid operationalattributes operator ou ous person
+pkicertificatetemplate pkiextendedkeyusage policies policy primarygroup primarygroupid principal principals property pwdlastset replication resetpassword
+rootdse samaccountname samaccounttype schema scriptpath securityidentifier serviceprincipalname sid sidhistory sids site sites spn spns subnets system
+trust trustattributes trustdirection trusted trusteddomain trusts upn user useraccountcontrol userprincipalname users validated-spn whencreated writedacl
+writeowner writeproperty writespn addself allextendedrights forcechangepassword owns readlapspassword readgmsapassword
+# Windows
+administrator administrators administrador appdata applocker assembly authenticated authority autorun backup batch bitlocker c$ admin$ ipc$ print$ netlogon
+sysvol certsrv clsid com computer computers controller controllers currentcontrolset currentversion currentuser currentbuild dcom default defender desktop disk dll
+documents downloads dpapi drivers enterprise everyone exe guest hive hkcr hkcu hkey_current_user hkey_local_machine hklm hku image iis inetpub inetsrv
+kerberos krbtgt lm local localhost localmachine localservice logon lsa lsaiso lsass lsass.exe machine memory microsoft microsoft.net minidump mof ms msc
+msi msrpc namedpipe networkservice nt ntlm ntlmssp ntlmv1 ntlmv2 ntuser ntuser.dat operators parameters perflogs pipe policymanager powershell.exe
+printers privilege process program programdata programfiles protected public registry remote roaming runonce sam schannel sebackupprivilege
+sechangenotifyprivilege secrets security sedebugprivilege seimpersonateprivilege seloaddriverprivilege server serviceaccount services session shell
+smss software spooler startup svchost system32 syswow64 task tasks temp terminal terminalserver token uac userprofile version virtual winlogon win32 win32_
+win32_process win32_operatingsystem windir windows windowsapps windowspowershell winnt winrm winsock wmi wow64 wow6432node wsus x64 x86 amd64
+framework framework64 microsoft.powershell v1.0 v2.0.50727 v4.0.30319 cimv2 standardcimv2 securitycenter2 subscription
+# Unix
+authorized_keys bash bash_history bashrc bin boot conf cron crontab cwd daemon dev etc fstab group.gid home hosts id_ed25519 id_rsa init known_hosts krb5.conf krb5ccname
+krb5.keytab lib log logs mail nologin nsswitch null opt passwd path proc profile proxychains.conf proxychains4.conf resolv.conf root run sbin shadow share shares
+shm smb.conf src ssh sshd_config stderr stdin stdout sudoers suid sgid tmp tty tun0 tun1 eth0 eth1 lo wlan0 wlan0mon usr var www wordlist wordlists
+# Protocols and formats
+aes aes128 aes256 api arcfour ascii asp aspx asn asn1 asreproast base64 basic bearer binary bytes ccache cer cert certificate certificates cifs cipher client
+content cookie crl crt csr csv ctx cve der des digest dns eap eku encoded encoding etype ftp gzip handshake header headers hex hmac host hostname html http https
+iv json jsp jwt kdc keytab key keys kirbi krb5 krb5asrep krb5tgs krb5cc mac md4 md5 method mime mssql mssqlsvc mysql negotiate netbios-ns netntlm netntlmv2 nfs ntlmv2-ssp
+oid pac pcap pem pfx pfx2john php pid pkcs pkcs12 pkinit port ports post postgres postgresql proxy psk python rc4 rdp request response rid rpc rsa san sasl script
+sha1 sha256 smb smb2 smbv1 smtp snmp soap socks socks4 socks5 sql ssid ssl sslv3 st subject subjectaltname tcp tgs tgt ticket tickets tls type udp unicode uri url
+utf utf-8 utf-16le utf16 utf8 vnc wpa wpa2 wpad ws wsman xml xpath xxe yaml yml zip
+# Offensive tools and their verbs
+adalanche amsi asktgt asktgs azurehound beacon bloodhound bof certify cme coerce_plus crack createnetonly currentluid describe dump dumphashes edrsandblast execute
+execute-assembly exploit export forge ghostpack godpotato golden goldenpac gpoabuse hashdump impacket impersonate implant inject invoke invoke-mimikatz
+juicypotato kerberoast kerberoastable krbrelay krbrelayx ligolo ligolo-ng listener listeners logonpasswords lolbas loot lsadump lsassy metasploit meterpreter mimikatz
+mimikatz.exe minikerberos misc mitm monitor msfconsole mythic nanodump netexec nishang nopac ntlmrelayx payload payloads persistence petitpotam pivot pkinittools
+potato powersploit powerup powerview powerview.ps1 powermad printerbug printnightmare printspoofer privesc psexec ptt pth pywhisker rce relay responder reverse reverse_tcp
+rubeus rubeus.exe s4u s4u2proxy s4u2self s4uself seatbelt sekurlsa sharpgpoabuse sharphound sharphound.exe sharpview shell_reverse_tcp shellcode silver sliver
+snaffler socat spoolsample stager stageless staged tgtdeleg triage tunnel vault webshell whisker winpeas linpeas winpeas.exe linpeas.sh zerologon
+# Files, repositories and everyday words of a terminal
+add admin admins agent alice all any app arg args array assets attacker attributes author auth body bob boolean branch build cache char class cmd code column command commands
+comment common config connect connection console convert count create creds credential credentials data database date debug delete demo dest destination dict directories
+domain_users download dst edit enabled end enum enumerate env error errors event events example examples exit expire extract false fail field file files filter find
+firewall flag folder format found from full function get git github github.com githubusercontent gitlab global grep hash hashes head hello help hidden history import include index
+info input insert install int interface internal issue item items join kali label last latest length level license limit line lines linux list listen lists local.txt login
+logout lookup main manager map mapping mask master match max message metadata min mode model module modules mount name names net network new next node none normal
+note notes now number offset old open option options order out output owner package page parent parse part parts pass password passwords permission permissions ping plain plugin
+plugins pool position print printf private prompt provider pull push query queue random range raw read readme readme.md record records recursive refresh release releases remove
+replace repo report requirements requirements.txt reset resource response.txt result results return rockyou rockyou.txt role roles row rows rule rules running sample save scan scope
+script.ps1 search seclists secret select self send set setting settings setup size sort source start stat state status step stop storage store stream string strings struct sub
+success sudo summary switch sync syntax sys table tag target targets test text time timeout title todo tool tools top total trace true txt types uid undefined unique unknown
+update upload usage usernames users.txt hosts.txt hashes.txt hash.txt passwords.txt targets.txt valid value values variable verbose verify view wait warning web width word words work
+workspace wrap write writeline xfreerdp yes zone
+# names of tools, protocols and people of the trade that appear in sentences
+sharpsccm meshcentral fodhelper specterops eternalblue eternalromance zerologon printnightmare privexchange typelib nuget linkedin roguepotato
+juicypotato godpotato printspoofer sweetpotato bluekeep openssh remoteregistry freerdp winpwnage computerdefaults dehashed haveibeenpwned
+finduncommonshares pyldapmonitor sharpldapmonitor directaccess rottenpotatong forcechange cptjesus improhound goodhound ultravnc tightvnc
+sharpwsus cimcmdlets netadapter netconnection scheduledtasks servermanager smbshare directoryservices windbg pydsinternals keycredentials
+kixtart exploitdb hacktricks payloadsallthethings gtfobins lolbas attackerkb virtualbox vmware hyperv onedrive sharepoint wordpress
+yara lolbin lotl osint ldif adfs imap coff cape vlan mitre csra dfsnm rprn adws ifeo cidr posix efsr ocsp wlan unix wldp bits byovd siem
+xdr dlp iocs ttps opsec revshells.com thehacker.recipes ms-scmr ms-prn ap-rep as-rep as-req tgs-rep tgs-req ms-pkca ms-rprn ms-efsr ms-drsr
+cheatsheet cheatsheets fundamentals methodology metodologia methodologies misconfiguration misconfigurations hardening auditing techniques
+enumeration poisoning spraying bleeding miscellaneous

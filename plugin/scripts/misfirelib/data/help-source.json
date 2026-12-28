@@ -1,0 +1,5166 @@
+{
+ "cmdlets": {
+  "Add-DomainGroupMember": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-GroupIdentity",
+   "-GroupName",
+   "-Identity",
+   "-Member",
+   "-MemberIdentity",
+   "-Members"
+  ],
+  "Add-DomainObjectAcl": [
+   "-Credential",
+   "-DistinguishedName",
+   "-DomainController",
+   "-Filter",
+   "-Name",
+   "-PrincipalDomain",
+   "-PrincipalIdentity",
+   "-ResultPageSize",
+   "-Rights",
+   "-RightsGUID",
+   "-SamAccountName",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-TargetDomain",
+   "-TargetIdentity",
+   "-TargetLDAPFilter",
+   "-TargetSearchBase",
+   "-Tombstone"
+  ],
+  "Add-ObjectAcl": [
+   "-Credential",
+   "-DistinguishedName",
+   "-DomainController",
+   "-Filter",
+   "-Name",
+   "-PrincipalDomain",
+   "-PrincipalIdentity",
+   "-ResultPageSize",
+   "-Rights",
+   "-RightsGUID",
+   "-SamAccountName",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-TargetDomain",
+   "-TargetIdentity",
+   "-TargetLDAPFilter",
+   "-TargetSearchBase",
+   "-Tombstone"
+  ],
+  "Add-RemoteConnection": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-Path",
+   "-dnshostname",
+   "-name"
+  ],
+  "Add-Win32Type": [
+   "-Charset",
+   "-DllName",
+   "-EntryPoint",
+   "-FunctionName",
+   "-Module",
+   "-Namespace",
+   "-NativeCallingConvention",
+   "-ParameterTypes",
+   "-ReturnType",
+   "-SetLastError"
+  ],
+  "Convert-ADName": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Identity",
+   "-Name",
+   "-ObjectName",
+   "-OutputType",
+   "-Server"
+  ],
+  "Convert-DNSRecord": [
+   "-DNSRecord"
+  ],
+  "Convert-DataToUInt16": [],
+  "Convert-FileRight": [
+   "-FSR"
+  ],
+  "Convert-LDAPProperty": [
+   "-Properties"
+  ],
+  "Convert-NameToSid": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Identity",
+   "-Name",
+   "-ObjectName",
+   "-Server"
+  ],
+  "Convert-SidToName": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-ObjectSid",
+   "-SID",
+   "-Server"
+  ],
+  "ConvertFrom-LDAPLogonHours": [
+   "-LogonHoursArray"
+  ],
+  "ConvertFrom-PacketOrderedDictionary": [],
+  "ConvertFrom-SID": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-ObjectSid",
+   "-SID",
+   "-Server"
+  ],
+  "ConvertFrom-UACValue": [
+   "-ShowAll",
+   "-UAC",
+   "-Value",
+   "-useraccountcontrol"
+  ],
+  "ConvertTo-LogonHoursArray": [
+   "-HoursArr"
+  ],
+  "ConvertTo-SID": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Identity",
+   "-Name",
+   "-ObjectName",
+   "-Server"
+  ],
+  "Disable-ADIDNSNode": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-SOASerialNumber",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Disable-MachineAccount": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-MachineAccount",
+   "-invalid_parameter"
+  ],
+  "Enable-ADIDNSNode": [
+   "-Credential",
+   "-DNSRecord",
+   "-Data",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-Port",
+   "-Preference",
+   "-Priority",
+   "-SOASerialNumber",
+   "-Static",
+   "-TTL",
+   "-Tombstone",
+   "-Type",
+   "-Weight",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Enable-MachineAccount": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-MachineAccount",
+   "-invalid_parameter"
+  ],
+  "Export-PowerViewCSV": [
+   "-Append",
+   "-Delimiter",
+   "-InputObject",
+   "-Path"
+  ],
+  "Find-DomainLocalGroupMember": [
+   "-CollectionMethod",
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-DomainController",
+   "-GroupName",
+   "-Jitter",
+   "-Method",
+   "-OperatingSystem",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-SiteName",
+   "-Threads",
+   "-Tombstone"
+  ],
+  "Find-DomainObjectPropertyOutlier": [
+   "-ADSPath",
+   "-Class",
+   "-ClassName",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-LDAPFilter",
+   "-ReferenceObject",
+   "-ReferencePropertySet",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Find-DomainProcess": [
+   "-AdminCount",
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-ComputerUnconstrained",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-Domain",
+   "-DomainController",
+   "-Group",
+   "-GroupName",
+   "-Jitter",
+   "-OperatingSystem",
+   "-ProcessName",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-SiteName",
+   "-StopOnSuccess",
+   "-Threads",
+   "-Tombstone",
+   "-Unconstrained",
+   "-UserAdminCount",
+   "-UserDomain",
+   "-UserGroupIdentity",
+   "-UserIdentity",
+   "-UserLDAPFilter",
+   "-UserSearchBase"
+  ],
+  "Find-DomainShare": [
+   "-CheckAccess",
+   "-CheckShareAccess",
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-Domain",
+   "-DomainController",
+   "-Jitter",
+   "-OperatingSystem",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-SiteName",
+   "-Threads",
+   "-Tombstone"
+  ],
+  "Find-DomainUserEvent": [
+   "-AdminCount",
+   "-CheckAccess",
+   "-ComputerName",
+   "-Credential",
+   "-Delay",
+   "-Domain",
+   "-DomainController",
+   "-EndTime",
+   "-Filter",
+   "-Group",
+   "-GroupName",
+   "-HostName",
+   "-Jitter",
+   "-MaxEvents",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-StartTime",
+   "-StopOnSuccess",
+   "-Threads",
+   "-Tombstone",
+   "-UserAdminCount",
+   "-UserDomain",
+   "-UserGroupIdentity",
+   "-UserIdentity",
+   "-UserLDAPFilter",
+   "-UserSearchBase",
+   "-dnshostname",
+   "-name"
+  ],
+  "Find-DomainUserLocation": [
+   "-AdminCount",
+   "-AllowDelegation",
+   "-CheckAccess",
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-ComputerUnconstrained",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-Domain",
+   "-DomainController",
+   "-Group",
+   "-GroupName",
+   "-Jitter",
+   "-OperatingSystem",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-ShowAll",
+   "-SiteName",
+   "-Stealth",
+   "-StealthSource",
+   "-StopOnSuccess",
+   "-Threads",
+   "-Tombstone",
+   "-Unconstrained",
+   "-UserAdminCount",
+   "-UserAllowDelegation",
+   "-UserDomain",
+   "-UserGroupIdentity",
+   "-UserIdentity",
+   "-UserLDAPFilter",
+   "-UserSearchBase"
+  ],
+  "Find-ForeignGroup": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Find-ForeignUser": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Find-GPOComputerAdmin": [
+   "-ADSPath",
+   "-Computer",
+   "-ComputerIdentity",
+   "-ComputerName",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-LocalGroup",
+   "-Name",
+   "-OU",
+   "-OUIdentity",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Find-GPOLocation": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Identity",
+   "-LocalGroup",
+   "-Name",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Find-InterestingDomainAcl": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-DomainName",
+   "-Filter",
+   "-LDAPFilter",
+   "-Name",
+   "-ResolveGUIDs",
+   "-ResultPageSize",
+   "-RightsFilter",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Find-InterestingDomainShareFile": [
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-CreationTime",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-DomainController",
+   "-ExcludedShares",
+   "-FreshEXEs",
+   "-Include",
+   "-Jitter",
+   "-LastAccessTime",
+   "-LastWriteTime",
+   "-OfficeDocs",
+   "-OperatingSystem",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-SearchTerms",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-Share",
+   "-SharePath",
+   "-SiteName",
+   "-Terms",
+   "-Threads",
+   "-Tombstone"
+  ],
+  "Find-InterestingFile": [
+   "-CheckWriteAccess",
+   "-CreationTime",
+   "-Credential",
+   "-ExcludeFolders",
+   "-ExcludeHidden",
+   "-FreshEXEs",
+   "-Include",
+   "-LastAccessTime",
+   "-LastWriteTime",
+   "-OfficeDocs",
+   "-Path",
+   "-SearchTerms",
+   "-Terms"
+  ],
+  "Find-LocalAdminAccess": [
+   "-CheckShareAccess",
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-DomainController",
+   "-Jitter",
+   "-OperatingSystem",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-SiteName",
+   "-Threads",
+   "-Tombstone"
+  ],
+  "Find-ManagedSecurityGroups": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Name",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-ADIDNSNodeAttribute": [
+   "-Attribute",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Get-ADIDNSNodeOwner": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Get-ADIDNSNodeTombstoned": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Get-ADIDNSPermission": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Get-ADIDNSZone": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Partition",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Get-CachedRDPConnection": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-DFSshare": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-DomainName",
+   "-Name",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone",
+   "-Version"
+  ],
+  "Get-DNSRecord": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-FindOne",
+   "-Properties",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ZoneName"
+  ],
+  "Get-DNSZone": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-FindOne",
+   "-Properties",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-Server",
+   "-ServerTimeLimit"
+  ],
+  "Get-Domain": [
+   "-Credential",
+   "-Domain"
+  ],
+  "Get-DomainComputer": [
+   "-ADSPath",
+   "-Credential",
+   "-DNSHostName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-OperatingSystem",
+   "-Ping",
+   "-Printers",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SPN",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-ServicePrincipalName",
+   "-SiteName",
+   "-Tombstone",
+   "-TrustedToAuth",
+   "-UACFilter",
+   "-Unconstrained"
+  ],
+  "Get-DomainController": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-LDAP",
+   "-Server"
+  ],
+  "Get-DomainDFSShare": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-DomainName",
+   "-Name",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone",
+   "-Version"
+  ],
+  "Get-DomainDFSShareV1": [
+   "-Credential",
+   "-Domain",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainDFSShareV2": [
+   "-Credential",
+   "-Domain",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainDNSRecord": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-FindOne",
+   "-Properties",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ZoneName"
+  ],
+  "Get-DomainDNSZone": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-FindOne",
+   "-Properties",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-Server",
+   "-ServerTimeLimit"
+  ],
+  "Get-DomainFileServer": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-DomainName",
+   "-Filter",
+   "-LDAPFilter",
+   "-Name",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainForeignGroupMember": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainForeignUser": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainGPO": [
+   "-ADSPath",
+   "-ComputerIdentity",
+   "-ComputerName",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone",
+   "-UserIdentity",
+   "-UserName"
+  ],
+  "Get-DomainGPOComputerLocalGroupMapping": [
+   "-ADSPath",
+   "-Computer",
+   "-ComputerIdentity",
+   "-ComputerName",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-LocalGroup",
+   "-Name",
+   "-OU",
+   "-OUIdentity",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainGPOLocalGroup": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-ResolveMembersToSIDs",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainGPOUserLocalGroupMapping": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Identity",
+   "-LocalGroup",
+   "-Name",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainGUIDMap": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-ResultPageSize",
+   "-Server",
+   "-ServerTimeLimit"
+  ],
+  "Get-DomainGroup": [
+   "-ADSPath",
+   "-AdminCount",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-GroupProperty",
+   "-GroupScope",
+   "-Identity",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberIdentity",
+   "-MemberName",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SamAccountName",
+   "-Scope",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone",
+   "-UserName"
+  ],
+  "Get-DomainGroupMember": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberName",
+   "-Name",
+   "-Recurse",
+   "-RecurseUsingMatchingRule",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainGroupMemberDeleted": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberName",
+   "-Name",
+   "-Raw",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainManagedSecurityGroup": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Name",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainOU": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-GPLink",
+   "-GUID",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainObject": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-Identity",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberName",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone",
+   "-UACFilter"
+  ],
+  "Get-DomainObjectAcl": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-ResolveGUIDs",
+   "-ResultPageSize",
+   "-Rights",
+   "-RightsFilter",
+   "-Sacl",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainObjectAttributeHistory": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberName",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainObjectLinkedAttributeHistory": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberName",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainPolicy": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Name",
+   "-Policy",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Source"
+  ],
+  "Get-DomainPolicyData": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Name",
+   "-Policy",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Source"
+  ],
+  "Get-DomainSID": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Server"
+  ],
+  "Get-DomainSPNTicket": [
+   "-Credential",
+   "-Format",
+   "-OutputFormat",
+   "-SPN",
+   "-ServicePrincipalName",
+   "-User"
+  ],
+  "Get-DomainSearcher": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-LDAPFilter",
+   "-Properties",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchBasePrefix",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainSite": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-GPLink",
+   "-GUID",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainSubnet": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-SiteName",
+   "-Tombstone"
+  ],
+  "Get-DomainTrust": [
+   "-ADSPath",
+   "-API",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-LDAPFilter",
+   "-NET",
+   "-Name",
+   "-Properties",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainTrustMapping": [
+   "-ADSPath",
+   "-API",
+   "-Credential",
+   "-DomainController",
+   "-Filter",
+   "-LDAPFilter",
+   "-NET",
+   "-Properties",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-DomainUser": [
+   "-ADSPath",
+   "-AdminCount",
+   "-AllowDelegation",
+   "-Credential",
+   "-DisallowDelegation",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-Identity",
+   "-KerberosPreauthNotRequired",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberName",
+   "-Name",
+   "-NoPreauth",
+   "-PreauthNotRequired",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SPN",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone",
+   "-TrustedToAuth",
+   "-UACFilter"
+  ],
+  "Get-DomainUserEvent": [
+   "-ComputerName",
+   "-Credential",
+   "-EndTime",
+   "-HostName",
+   "-MaxEvents",
+   "-StartTime",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-Forest": [
+   "-Credential",
+   "-Forest"
+  ],
+  "Get-ForestDomain": [
+   "-Credential",
+   "-Forest"
+  ],
+  "Get-ForestGlobalCatalog": [
+   "-Credential",
+   "-Forest"
+  ],
+  "Get-ForestSchemaClass": [
+   "-Class",
+   "-ClassName",
+   "-Credential",
+   "-Forest",
+   "-Name"
+  ],
+  "Get-ForestTrust": [
+   "-Credential",
+   "-Forest",
+   "-Name"
+  ],
+  "Get-GPODelegation": [
+   "-GPOName",
+   "-PageSize"
+  ],
+  "Get-GUIDMap": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-ResultPageSize",
+   "-Server",
+   "-ServerTimeLimit"
+  ],
+  "Get-GptTmpl": [
+   "-Credential",
+   "-GptTmplPath",
+   "-OutputObject",
+   "-Path",
+   "-gpcfilesyspath"
+  ],
+  "Get-GroupsXML": [
+   "-Credential",
+   "-GroupsXMLPath",
+   "-Path"
+  ],
+  "Get-IPAddress": [
+   "-ComputerName",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-IniContent": [
+   "-Credential",
+   "-FullName",
+   "-Name",
+   "-OutputObject",
+   "-Path"
+  ],
+  "Get-KerberosAESKey": [
+   "-Iteration",
+   "-OutputType",
+   "-Password",
+   "-Salt"
+  ],
+  "Get-LastLoggedOn": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-LoggedOnLocal": [
+   "-ComputerName",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-MachineAccountAttribute": [
+   "-Attribute",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-MachineAccount",
+   "-invalid_parameter"
+  ],
+  "Get-MachineAccountCreator": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-invalid_parameter"
+  ],
+  "Get-Name": [
+   "-Raw"
+  ],
+  "Get-NetComputer": [
+   "-ADSPath",
+   "-Credential",
+   "-DNSHostName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-OperatingSystem",
+   "-Ping",
+   "-Printers",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SPN",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-ServicePrincipalName",
+   "-SiteName",
+   "-Tombstone",
+   "-TrustedToAuth",
+   "-UACFilter",
+   "-Unconstrained"
+  ],
+  "Get-NetComputerSiteName": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-NetDomain": [
+   "-Credential",
+   "-Domain"
+  ],
+  "Get-NetDomainController": [
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-LDAP",
+   "-Server"
+  ],
+  "Get-NetDomainTrust": [
+   "-ADSPath",
+   "-API",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-LDAPFilter",
+   "-NET",
+   "-Name",
+   "-Properties",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-NetFileServer": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-DomainName",
+   "-Filter",
+   "-LDAPFilter",
+   "-Name",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-NetForest": [
+   "-Credential",
+   "-Forest"
+  ],
+  "Get-NetForestCatalog": [
+   "-Credential",
+   "-Forest"
+  ],
+  "Get-NetForestDomain": [
+   "-Credential",
+   "-Forest"
+  ],
+  "Get-NetForestTrust": [
+   "-Credential",
+   "-Forest",
+   "-Name"
+  ],
+  "Get-NetGPO": [
+   "-ADSPath",
+   "-ComputerIdentity",
+   "-ComputerName",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone",
+   "-UserIdentity",
+   "-UserName"
+  ],
+  "Get-NetGPOGroup": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-ResolveMembersToSIDs",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-NetGroup": [
+   "-ADSPath",
+   "-AdminCount",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-GroupProperty",
+   "-GroupScope",
+   "-Identity",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberIdentity",
+   "-MemberName",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SamAccountName",
+   "-Scope",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone",
+   "-UserName"
+  ],
+  "Get-NetGroupMember": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberName",
+   "-Name",
+   "-Recurse",
+   "-RecurseUsingMatchingRule",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-NetLocalGroup": [
+   "-CollectionMethod",
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-Method",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-NetLocalGroupMember": [
+   "-CollectionMethod",
+   "-ComputerName",
+   "-Credential",
+   "-GroupName",
+   "-HostName",
+   "-Method",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-NetLoggedon": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-NetOU": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-GPLink",
+   "-GUID",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-NetProcess": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-NetRDPSession": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-NetSession": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-NetShare": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-NetSite": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-GPLink",
+   "-GUID",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-NetSubnet": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-SiteName",
+   "-Tombstone"
+  ],
+  "Get-NetUser": [
+   "-ADSPath",
+   "-AdminCount",
+   "-AllowDelegation",
+   "-Credential",
+   "-DisallowDelegation",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-FindOne",
+   "-Identity",
+   "-KerberosPreauthNotRequired",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberName",
+   "-Name",
+   "-NoPreauth",
+   "-PreauthNotRequired",
+   "-Properties",
+   "-Raw",
+   "-ResultPageSize",
+   "-ReturnOne",
+   "-SPN",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-SecurityMasks",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone",
+   "-TrustedToAuth",
+   "-UACFilter"
+  ],
+  "Get-ObjectAcl": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-ResolveGUIDs",
+   "-ResultPageSize",
+   "-Rights",
+   "-RightsFilter",
+   "-Sacl",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Get-PathAcl": [
+   "-Credential",
+   "-FullName",
+   "-Path"
+  ],
+  "Get-PrincipalContext": [
+   "-Credential",
+   "-Domain",
+   "-GroupIdentity",
+   "-GroupName",
+   "-Identity"
+  ],
+  "Get-Property": [],
+  "Get-Proxy": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-RegLoggedOn": [
+   "-ComputerName",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-RegistryMountedDrive": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-SiteName": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-UserEvent": [
+   "-ComputerName",
+   "-Credential",
+   "-EndTime",
+   "-HostName",
+   "-MaxEvents",
+   "-StartTime",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-WMIProcess": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-WMIRegCachedRDPConnection": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-WMIRegLastLoggedOn": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-WMIRegMountedDrive": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Get-WMIRegProxy": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Grant-ADIDNSPermission": [
+   "-Access",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-Principal",
+   "-Type",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Invoke-ACLScanner": [
+   "-ADSPath",
+   "-Credential",
+   "-Domain",
+   "-DomainController",
+   "-DomainName",
+   "-Filter",
+   "-LDAPFilter",
+   "-Name",
+   "-ResolveGUIDs",
+   "-ResultPageSize",
+   "-RightsFilter",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Invoke-AgentSmith": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-MachineAccountPrefix",
+   "-MachineAccountQuota",
+   "-NetBIOSDomain",
+   "-NoWarning",
+   "-Password",
+   "-Sleep",
+   "-invalid_parameter"
+  ],
+  "Invoke-CheckLocalAdminAccess": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Invoke-EnumerateLocalAdmin": [
+   "-CollectionMethod",
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-DomainController",
+   "-GroupName",
+   "-Jitter",
+   "-Method",
+   "-OperatingSystem",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-SiteName",
+   "-Threads",
+   "-Tombstone"
+  ],
+  "Invoke-EventHunter": [
+   "-AdminCount",
+   "-CheckAccess",
+   "-ComputerName",
+   "-Credential",
+   "-Delay",
+   "-Domain",
+   "-DomainController",
+   "-EndTime",
+   "-Filter",
+   "-Group",
+   "-GroupName",
+   "-HostName",
+   "-Jitter",
+   "-MaxEvents",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-StartTime",
+   "-StopOnSuccess",
+   "-Threads",
+   "-Tombstone",
+   "-UserAdminCount",
+   "-UserDomain",
+   "-UserGroupIdentity",
+   "-UserIdentity",
+   "-UserLDAPFilter",
+   "-UserSearchBase",
+   "-dnshostname",
+   "-name"
+  ],
+  "Invoke-FileFinder": [
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-CreationTime",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-DomainController",
+   "-ExcludedShares",
+   "-FreshEXEs",
+   "-Include",
+   "-Jitter",
+   "-LastAccessTime",
+   "-LastWriteTime",
+   "-OfficeDocs",
+   "-OperatingSystem",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-SearchTerms",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-Share",
+   "-SharePath",
+   "-SiteName",
+   "-Terms",
+   "-Threads",
+   "-Tombstone"
+  ],
+  "Invoke-Kerberoast": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Format",
+   "-Identity",
+   "-LDAPFilter",
+   "-MemberDistinguishedName",
+   "-MemberName",
+   "-Name",
+   "-OutputFormat",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Invoke-MapDomainTrust": [
+   "-ADSPath",
+   "-API",
+   "-Credential",
+   "-DomainController",
+   "-Filter",
+   "-LDAPFilter",
+   "-NET",
+   "-Properties",
+   "-ResultPageSize",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Invoke-Method": [],
+  "Invoke-ProcessHunter": [
+   "-AdminCount",
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-ComputerUnconstrained",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-Domain",
+   "-DomainController",
+   "-Group",
+   "-GroupName",
+   "-Jitter",
+   "-OperatingSystem",
+   "-ProcessName",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-SiteName",
+   "-StopOnSuccess",
+   "-Threads",
+   "-Tombstone",
+   "-Unconstrained",
+   "-UserAdminCount",
+   "-UserDomain",
+   "-UserGroupIdentity",
+   "-UserIdentity",
+   "-UserLDAPFilter",
+   "-UserSearchBase"
+  ],
+  "Invoke-RevertToSelf": [
+   "-TokenHandle"
+  ],
+  "Invoke-ShareFinder": [
+   "-CheckAccess",
+   "-CheckShareAccess",
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-Domain",
+   "-DomainController",
+   "-Jitter",
+   "-OperatingSystem",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-SiteName",
+   "-Threads",
+   "-Tombstone"
+  ],
+  "Invoke-ThreadedFunction": [
+   "-ComputerName",
+   "-NoImports",
+   "-ScriptBlock",
+   "-ScriptParameters",
+   "-Threads"
+  ],
+  "Invoke-UserHunter": [
+   "-AdminCount",
+   "-AllowDelegation",
+   "-CheckAccess",
+   "-ComputerDomain",
+   "-ComputerLDAPFilter",
+   "-ComputerName",
+   "-ComputerOperatingSystem",
+   "-ComputerSearchBase",
+   "-ComputerServicePack",
+   "-ComputerSiteName",
+   "-ComputerUnconstrained",
+   "-Credential",
+   "-DNSHostName",
+   "-Delay",
+   "-Domain",
+   "-DomainController",
+   "-Group",
+   "-GroupName",
+   "-Jitter",
+   "-OperatingSystem",
+   "-ResultPageSize",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-ServicePack",
+   "-ShowAll",
+   "-SiteName",
+   "-Stealth",
+   "-StealthSource",
+   "-StopOnSuccess",
+   "-Threads",
+   "-Tombstone",
+   "-Unconstrained",
+   "-UserAdminCount",
+   "-UserAllowDelegation",
+   "-UserDomain",
+   "-UserGroupIdentity",
+   "-UserIdentity",
+   "-UserLDAPFilter",
+   "-UserSearchBase"
+  ],
+  "Invoke-UserImpersonation": [
+   "-Credential",
+   "-Quiet",
+   "-TokenHandle"
+  ],
+  "New-ADIDNSNode": [
+   "-Credential",
+   "-DNSRecord",
+   "-Data",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Forest",
+   "-Node",
+   "-Partition",
+   "-Port",
+   "-Preference",
+   "-Priority",
+   "-SOASerialNumber",
+   "-Static",
+   "-TTL",
+   "-Tombstone",
+   "-Type",
+   "-Weight",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "New-ADObjectAccessControlEntry": [
+   "-AccessControlType",
+   "-AuditFlag",
+   "-Credential",
+   "-DistinguishedName",
+   "-DomainController",
+   "-InheritanceType",
+   "-InheritedObjectType",
+   "-Name",
+   "-ObjectType",
+   "-PrincipalDomain",
+   "-PrincipalIdentity",
+   "-ResultPageSize",
+   "-Right",
+   "-SamAccountName",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "New-DNSNameArray": [
+   "-Name"
+  ],
+  "New-DNSRecordArray": [
+   "-Data",
+   "-DomainController",
+   "-Port",
+   "-Preference",
+   "-Priority",
+   "-SOASerialNumber",
+   "-Static",
+   "-TTL",
+   "-Type",
+   "-Weight",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "New-DomainGroup": [
+   "-Credential",
+   "-Description",
+   "-DisplayName",
+   "-Domain",
+   "-Name",
+   "-SamAccountName"
+  ],
+  "New-DomainUser": [
+   "-AccountPassword",
+   "-Credential",
+   "-Description",
+   "-DisplayName",
+   "-Domain",
+   "-Name",
+   "-Password",
+   "-SamAccountName"
+  ],
+  "New-DynamicParameter": [
+   "-Alias",
+   "-AllowEmptyCollection",
+   "-AllowEmptyString",
+   "-AllowNull",
+   "-BoundParameters",
+   "-CreateVariables",
+   "-Dictionary",
+   "-DontShow",
+   "-HelpMessage",
+   "-Mandatory",
+   "-Name",
+   "-ParameterSetName",
+   "-Position",
+   "-Type",
+   "-ValidateCount",
+   "-ValidateLength",
+   "-ValidateNotNull",
+   "-ValidateNotNullOrEmpty",
+   "-ValidatePattern",
+   "-ValidateRange",
+   "-ValidateScript",
+   "-ValidateSet",
+   "-ValueFromPipeline",
+   "-ValueFromPipelineByPropertyName",
+   "-ValueFromRemainingArguments",
+   "-true"
+  ],
+  "New-InMemoryModule": [
+   "-ModuleName"
+  ],
+  "New-MachineAccount": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-MachineAccount",
+   "-Password",
+   "-invalid_parameter"
+  ],
+  "New-PacketDNSSOAQuery": [
+   "-Name"
+  ],
+  "New-RandomByteArray": [
+   "-Length",
+   "-Maximum",
+   "-Minimum"
+  ],
+  "New-SOASerialNumberArray": [
+   "-DomainController",
+   "-Increment",
+   "-SOASerialNumber",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "New-ThreadedFunction": [
+   "-ComputerName",
+   "-NoImports",
+   "-ScriptBlock",
+   "-ScriptParameters",
+   "-Threads"
+  ],
+  "Parse-Pkt": [
+   "-Pkt"
+  ],
+  "Remove-ADIDNSNode": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Remove-DomainGroupMember": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-GroupIdentity",
+   "-GroupName",
+   "-Identity",
+   "-Member",
+   "-MemberIdentity",
+   "-Members"
+  ],
+  "Remove-DomainObjectAcl": [
+   "-Credential",
+   "-DistinguishedName",
+   "-DomainController",
+   "-Filter",
+   "-Name",
+   "-PrincipalDomain",
+   "-PrincipalIdentity",
+   "-ResultPageSize",
+   "-Rights",
+   "-RightsGUID",
+   "-SamAccountName",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-TargetDomain",
+   "-TargetIdentity",
+   "-TargetLDAPFilter",
+   "-TargetSearchBase",
+   "-Tombstone"
+  ],
+  "Remove-MachineAccount": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-MachineAccount",
+   "-invalid_parameter"
+  ],
+  "Remove-RemoteConnection": [
+   "-ComputerName",
+   "-HostName",
+   "-Path",
+   "-dnshostname",
+   "-name"
+  ],
+  "Rename-ADIDNSNode": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-NodeNew",
+   "-Partition",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Request-SPNTicket": [
+   "-Credential",
+   "-Format",
+   "-OutputFormat",
+   "-SPN",
+   "-ServicePrincipalName",
+   "-User"
+  ],
+  "Resolve-IPAddress": [
+   "-ComputerName",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Revoke-ADIDNSPermission": [
+   "-Access",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-Principal",
+   "-Type",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Set-ADIDNSNodeAttribute": [
+   "-Append",
+   "-Attribute",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-Value",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Set-ADIDNSNodeOwner": [
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Node",
+   "-Partition",
+   "-Principal",
+   "-Zone",
+   "-invalid_parameter"
+  ],
+  "Set-DomainObject": [
+   "-ADSPath",
+   "-Clear",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-Replace",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Set",
+   "-Tombstone",
+   "-XOR"
+  ],
+  "Set-DomainObjectOwner": [
+   "-ADSPath",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-Filter",
+   "-Identity",
+   "-LDAPFilter",
+   "-Name",
+   "-Owner",
+   "-OwnerIdentity",
+   "-ResultPageSize",
+   "-SamAccountName",
+   "-SearchBase",
+   "-SearchScope",
+   "-Server",
+   "-ServerTimeLimit",
+   "-Tombstone"
+  ],
+  "Set-DomainUserPassword": [
+   "-AccountPassword",
+   "-Credential",
+   "-Domain",
+   "-Identity",
+   "-Password",
+   "-User",
+   "-UserIdentity",
+   "-UserName"
+  ],
+  "Set-MachineAccountAttribute": [
+   "-Append",
+   "-Attribute",
+   "-Credential",
+   "-DistinguishedName",
+   "-Domain",
+   "-DomainController",
+   "-MachineAccount",
+   "-Value",
+   "-invalid_parameter"
+  ],
+  "Set-Property": [],
+  "Split-Path": [
+   "-Path"
+  ],
+  "Test-AdminAccess": [
+   "-ComputerName",
+   "-Credential",
+   "-HostName",
+   "-dnshostname",
+   "-name"
+  ],
+  "Test-Write": [
+   "-Path"
+  ]
+ },
+ "collected": "2026-12-28",
+ "format": 1,
+ "origin": {
+  "PowerView": "github.com/PowerShellMafia/PowerSploit, 2020-08-17 (d943001)",
+  "Powermad": "github.com/Kevin-Robertson/Powermad, 2023-01-11 (3ad36e6)",
+  "Rubeus": "github.com/GhostPack/Rubeus, 2025-11-14 (74215f6)",
+  "addspn": "github.com/dirkjanm/krbrelayx, 2026-10-23 (dd22943)",
+  "bloodyAD": "github.com/CravateRouge/bloodyAD, 2026-11-10 (c295098)",
+  "coercer": "github.com/p0dalirius/Coercer, 2026-12-03 (d1afe9d)",
+  "dnstool": "github.com/dirkjanm/krbrelayx, 2026-10-23 (dd22943)",
+  "gMSADumper.py": "github.com/micahvandeusen/gMSADumper, 2024-02-12 (e03187c)",
+  "getnthash.py": "github.com/dirkjanm/PKINITtools, 2025-01-03 (0f0cfa5)",
+  "gettgtpkinit.py": "github.com/dirkjanm/PKINITtools, 2025-01-03 (0f0cfa5)",
+  "kerbrute": "github.com/ropnop/kerbrute, 2020-11-16 (9cfb81e)",
+  "krbrelayx": "github.com/dirkjanm/krbrelayx, 2026-10-23 (dd22943)",
+  "ligolo-agent": "github.com/nicocha30/ligolo-ng, 2026-12-04 (74c7afc)",
+  "ligolo-proxy": "github.com/nicocha30/ligolo-ng, 2026-12-04 (74c7afc)",
+  "petitpotam": "github.com/topotam/PetitPotam, 2024-08-15 (c5d5221)",
+  "printerbug": "github.com/dirkjanm/krbrelayx, 2026-10-23 (dd22943)",
+  "privexchange.py": "github.com/dirkjanm/PrivExchange, 2020-01-23 (3a6dea3)",
+  "pxethiefy.py": "github.com/csandker/pxethiefy, 2026-07-18 (33801de)",
+  "pywhisker.py": "github.com/ShutdownRepo/pywhisker, 2026-12-10 (76d7e5d)",
+  "targetedKerberoast.py": "github.com/ShutdownRepo/targetedKerberoast, 2026-12-08 (5857fb4)",
+  "windapsearch": "github.com/ropnop/go-windapsearch, 2021-03-25 (ed05587)",
+  "windapsearch.py": "github.com/ropnop/windapsearch, 2020-05-24 (7724ec4)"
+ },
+ "system": "public source code",
+ "tools": {
+  "Rubeus": {
+   "help": {
+    "": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/nowrap",
+      "/quiet"
+     ],
+     "subcommands": [
+      "asktgs",
+      "asktgt",
+      "asrep2kirbi",
+      "asreproast",
+      "brute",
+      "changepw",
+      "createnetonly",
+      "currentluid",
+      "describe",
+      "diamond",
+      "dump",
+      "golden",
+      "harvest",
+      "hash",
+      "kerberoast",
+      "kirbi",
+      "klist",
+      "logonsession",
+      "monitor",
+      "preauthscan",
+      "ptt",
+      "purge",
+      "renew",
+      "s4u",
+      "silver",
+      "tgssub",
+      "tgtdeleg",
+      "triage"
+     ]
+    },
+    "asktgs": {
+     "options": [
+      "/KDC_PROXY",
+      "/asrepkey",
+      "/consoleoutfile",
+      "/dc",
+      "/debug",
+      "/dmsa",
+      "/enctype",
+      "/enterprise",
+      "/keyList",
+      "/luid",
+      "/nowrap",
+      "/opsec",
+      "/outfile",
+      "/password",
+      "/printargs",
+      "/proxyurl",
+      "/ptt",
+      "/quiet",
+      "/service",
+      "/servicekey",
+      "/servicetype",
+      "/targetdomain",
+      "/targetuser",
+      "/tgs",
+      "/ticket",
+      "/u2u",
+      "/user"
+     ],
+     "subcommands": []
+    },
+    "asktgt": {
+     "options": [
+      "/KDC_PROXY",
+      "/aes128",
+      "/aes256",
+      "/certificate",
+      "/changepw",
+      "/consoleoutfile",
+      "/createnetonly",
+      "/dc",
+      "/debug",
+      "/des",
+      "/domain",
+      "/enctype",
+      "/force",
+      "/getcredentials",
+      "/luid",
+      "/nopac",
+      "/nopreauth",
+      "/nowrap",
+      "/ntlm",
+      "/oldsam",
+      "/opsec",
+      "/outfile",
+      "/password",
+      "/principaltype",
+      "/proxyurl",
+      "/ptt",
+      "/quiet",
+      "/rc4",
+      "/service",
+      "/servicekey",
+      "/show",
+      "/suppenctype",
+      "/user",
+      "/verifycerts",
+      "/verifychain"
+     ],
+     "subcommands": []
+    },
+    "asrep2kirbi": {
+     "options": [
+      "/asrep",
+      "/consoleoutfile",
+      "/debug",
+      "/enctype",
+      "/key",
+      "/keyhex",
+      "/luid",
+      "/nowrap",
+      "/outfile",
+      "/ptt",
+      "/quiet"
+     ],
+     "subcommands": []
+    },
+    "asreproast": {
+     "options": [
+      "/aes",
+      "/consoleoutfile",
+      "/credpassword",
+      "/creduser",
+      "/dc",
+      "/debug",
+      "/des",
+      "/domain",
+      "/format",
+      "/ldapfilter",
+      "/ldaps",
+      "/nowrap",
+      "/ou",
+      "/outfile",
+      "/quiet",
+      "/user"
+     ],
+     "subcommands": []
+    },
+    "brute": {
+     "options": [
+      "/consoleoutfile",
+      "/credpassword",
+      "/creduser",
+      "/dc",
+      "/debug",
+      "/domain",
+      "/noticket",
+      "/nowrap",
+      "/ou",
+      "/outfile",
+      "/password",
+      "/passwords",
+      "/quiet",
+      "/user",
+      "/users",
+      "/verbose"
+     ],
+     "subcommands": []
+    },
+    "changepw": {
+     "options": [
+      "/consoleoutfile",
+      "/dc",
+      "/debug",
+      "/new",
+      "/nowrap",
+      "/quiet",
+      "/targetuser",
+      "/ticket"
+     ],
+     "subcommands": []
+    },
+    "createnetonly": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/domain",
+      "/nowrap",
+      "/password",
+      "/program",
+      "/quiet",
+      "/show",
+      "/ticket",
+      "/username"
+     ],
+     "subcommands": []
+    },
+    "currentluid": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/nowrap",
+      "/quiet"
+     ],
+     "subcommands": []
+    },
+    "describe": {
+     "options": [
+      "/asrepkey",
+      "/consoleoutfile",
+      "/debug",
+      "/desplaintext",
+      "/krbkey",
+      "/nowrap",
+      "/quiet",
+      "/servicedomain",
+      "/servicekey",
+      "/serviceuser",
+      "/ticket"
+     ],
+     "subcommands": []
+    },
+    "diamond": {
+     "options": [
+      "/aes128",
+      "/aes256",
+      "/certificate",
+      "/consoleoutfile",
+      "/createnetonly",
+      "/dc",
+      "/debug",
+      "/des",
+      "/domain",
+      "/enctype",
+      "/groups",
+      "/krbkey",
+      "/luid",
+      "/nowrap",
+      "/ntlm",
+      "/oldsam",
+      "/outfile",
+      "/password",
+      "/ptt",
+      "/quiet",
+      "/rc4",
+      "/show",
+      "/sids",
+      "/tgtdeleg",
+      "/ticketuser",
+      "/ticketuserid",
+      "/user"
+     ],
+     "subcommands": []
+    },
+    "dump": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/luid",
+      "/nowrap",
+      "/quiet",
+      "/server",
+      "/service",
+      "/user"
+     ],
+     "subcommands": []
+    },
+    "golden": {
+     "options": [
+      "/aes128",
+      "/aes256",
+      "/authtime",
+      "/badpwdcount",
+      "/consoleoutfile",
+      "/credpassword",
+      "/creduser",
+      "/dc",
+      "/debug",
+      "/des",
+      "/dispalyname",
+      "/displayname",
+      "/domain",
+      "/enctype",
+      "/endtime",
+      "/extendedupndns",
+      "/flags",
+      "/groups",
+      "/homedir",
+      "/homedrive",
+      "/id",
+      "/lastlogon",
+      "/ldap",
+      "/logofftime",
+      "/logoncount",
+      "/maxpassage",
+      "/minpassage",
+      "/netbios",
+      "/nowrap",
+      "/ntlm",
+      "/oldpac",
+      "/outfile",
+      "/passlastset",
+      "/pgid",
+      "/printcmd",
+      "/profilepath",
+      "/ptt",
+      "/pwdlastset",
+      "/quiet",
+      "/rangeend",
+      "/rangeinterval",
+      "/rc4",
+      "/renewtill",
+      "/resourcegroups",
+      "/resourcegroupsid",
+      "/rodcNumber",
+      "/scriptpath",
+      "/sid",
+      "/sids",
+      "/starttime",
+      "/uac",
+      "/user"
+     ],
+     "subcommands": []
+    },
+    "harvest": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/displayinterval",
+      "/filteruser",
+      "/interval",
+      "/monitorinterval",
+      "/nowrap",
+      "/quiet",
+      "/registry",
+      "/runfor",
+      "/targetuser"
+     ],
+     "subcommands": []
+    },
+    "hash": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/domain",
+      "/nowrap",
+      "/password",
+      "/quiet",
+      "/user"
+     ],
+     "subcommands": []
+    },
+    "kerberoast": {
+     "options": [
+      "/aes",
+      "/autoenterprise",
+      "/consoleoutfile",
+      "/credpassword",
+      "/creduser",
+      "/dc",
+      "/debug",
+      "/delay",
+      "/domain",
+      "/enterprise",
+      "/jitter",
+      "/ldapfilter",
+      "/ldaps",
+      "/nopreauth",
+      "/nowrap",
+      "/ou",
+      "/outfile",
+      "/pwdsetafter",
+      "/pwdsetbefore",
+      "/quiet",
+      "/rc4opsec",
+      "/resultlimit",
+      "/simple",
+      "/spn",
+      "/spns",
+      "/stats",
+      "/tgtdeleg",
+      "/ticket",
+      "/user",
+      "/usetgtdeleg"
+     ],
+     "subcommands": []
+    },
+    "kirbi": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/kirbi",
+      "/luid",
+      "/nowrap",
+      "/outfile",
+      "/ptt",
+      "/quiet",
+      "/sessionetype",
+      "/sessionkey"
+     ],
+     "subcommands": []
+    },
+    "klist": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/luid",
+      "/nowrap",
+      "/quiet",
+      "/server",
+      "/service",
+      "/user"
+     ],
+     "subcommands": []
+    },
+    "logonsession": {
+     "options": [
+      "/consoleoutfile",
+      "/current",
+      "/debug",
+      "/luid",
+      "/nowrap",
+      "/quiet"
+     ],
+     "subcommands": []
+    },
+    "monitor": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/filteruser",
+      "/interval",
+      "/monitorinterval",
+      "/nowrap",
+      "/quiet",
+      "/registry",
+      "/runfor",
+      "/targetuser"
+     ],
+     "subcommands": []
+    },
+    "preauthscan": {
+     "options": [
+      "/KDC_PROXY",
+      "/consoleoutfile",
+      "/dc",
+      "/debug",
+      "/domain",
+      "/nowrap",
+      "/proxyurl",
+      "/quiet",
+      "/users"
+     ],
+     "subcommands": []
+    },
+    "ptt": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/luid",
+      "/nowrap",
+      "/quiet",
+      "/ticket"
+     ],
+     "subcommands": []
+    },
+    "purge": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/luid",
+      "/nowrap",
+      "/quiet"
+     ],
+     "subcommands": []
+    },
+    "renew": {
+     "options": [
+      "/autorenew",
+      "/consoleoutfile",
+      "/dc",
+      "/debug",
+      "/nowrap",
+      "/outfile",
+      "/ptt",
+      "/quiet",
+      "/ticket"
+     ],
+     "subcommands": []
+    },
+    "s4u": {
+     "options": [
+      "/KDC_PROXY",
+      "/aes256",
+      "/altservice",
+      "/bronzebit",
+      "/consoleoutfile",
+      "/createnetonly",
+      "/dc",
+      "/debug",
+      "/domain",
+      "/impersonatedomain",
+      "/impersonateuser",
+      "/msdsspn",
+      "/nopac",
+      "/nowrap",
+      "/opsec",
+      "/outfile",
+      "/proxyurl",
+      "/ptt",
+      "/quiet",
+      "/rc4",
+      "/self",
+      "/show",
+      "/targetdc",
+      "/targetdomain",
+      "/tgs",
+      "/ticket",
+      "/user"
+     ],
+     "subcommands": []
+    },
+    "silver": {
+     "options": [
+      "/aes128",
+      "/aes256",
+      "/authdata",
+      "/authtime",
+      "/badpwdcount",
+      "/cname",
+      "/consoleoutfile",
+      "/crealm",
+      "/credpassword",
+      "/creduser",
+      "/dc",
+      "/debug",
+      "/des",
+      "/dispalyname",
+      "/displayname",
+      "/domain",
+      "/enctype",
+      "/endtime",
+      "/extendedupndns",
+      "/flags",
+      "/groups",
+      "/homedir",
+      "/homedrive",
+      "/id",
+      "/krbenctype",
+      "/krbkey",
+      "/lastlogon",
+      "/ldap",
+      "/logofftime",
+      "/logoncount",
+      "/maxpassage",
+      "/minpassage",
+      "/netbios",
+      "/newpac",
+      "/nofullpacsig",
+      "/nowrap",
+      "/ntlm",
+      "/outfile",
+      "/passlastset",
+      "/pgid",
+      "/printcmd",
+      "/profilepath",
+      "/ptt",
+      "/pwdlastset",
+      "/quiet",
+      "/rangeend",
+      "/rangeinterval",
+      "/rc4",
+      "/renewtill",
+      "/resourcegroups",
+      "/resourcegroupsid",
+      "/s4uproxytarget",
+      "/s4utransitedservices",
+      "/scriptpath",
+      "/service",
+      "/sid",
+      "/sids",
+      "/starttime",
+      "/uac",
+      "/user"
+     ],
+     "subcommands": []
+    },
+    "tgssub": {
+     "options": [
+      "/altservice",
+      "/consoleoutfile",
+      "/debug",
+      "/luid",
+      "/nowrap",
+      "/ptt",
+      "/quiet",
+      "/srealm",
+      "/ticket"
+     ],
+     "subcommands": []
+    },
+    "tgtdeleg": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/nowrap",
+      "/quiet",
+      "/target"
+     ],
+     "subcommands": []
+    },
+    "triage": {
+     "options": [
+      "/consoleoutfile",
+      "/debug",
+      "/luid",
+      "/nowrap",
+      "/quiet",
+      "/server",
+      "/service",
+      "/user"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2025-11-14 (74215f6)"
+  },
+  "addspn": {
+   "help": {
+    "": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--additional",
+      "--clear",
+      "--help",
+      "--kerberos",
+      "--query",
+      "--remove",
+      "-a",
+      "-c",
+      "-h",
+      "-k",
+      "-q",
+      "-r"
+     ],
+     "loose": [],
+     "options": [
+      "--additional",
+      "--clear",
+      "--help",
+      "--kerberos",
+      "--password",
+      "--query",
+      "--remove",
+      "--spn",
+      "--target",
+      "--target-type",
+      "--user",
+      "-T",
+      "-a",
+      "-aesKey",
+      "-c",
+      "-dc-ip",
+      "-h",
+      "-k",
+      "-p",
+      "-q",
+      "-r",
+      "-s",
+      "-t",
+      "-u"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-10-23 (dd22943)"
+  },
+  "bloodyAD": {
+   "help": {
+    "": {
+     "options": [
+      "--certificate",
+      "--dc-ip",
+      "--dns",
+      "--domain",
+      "--format",
+      "--gc",
+      "--help",
+      "--host",
+      "--json",
+      "--kerberos",
+      "--password",
+      "--secure",
+      "--timeout",
+      "--username",
+      "--verbose",
+      "-H",
+      "-c",
+      "-d",
+      "-f",
+      "-h",
+      "-i",
+      "-k",
+      "-p",
+      "-s",
+      "-t",
+      "-u",
+      "-v"
+     ],
+     "subcommands": [
+      "add",
+      "get",
+      "msldap",
+      "remove",
+      "set"
+     ]
+    },
+    "add": {
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": [
+      "badSuccessor",
+      "computer",
+      "dcsync",
+      "dnsRecord",
+      "genericAll",
+      "gmsaGroup",
+      "groupMember",
+      "rbcd",
+      "shadowCredentials",
+      "uac",
+      "user"
+     ]
+    },
+    "add badSuccessor": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--prepatch",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--ou",
+      "--prepatch",
+      "-h",
+      "-t"
+     ],
+     "subcommands": []
+    },
+    "add computer": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--lifetime",
+      "--ou",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "add dcsync": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "add dnsRecord": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--dnstype",
+      "--help",
+      "--port",
+      "--preference",
+      "--priority",
+      "--ttl",
+      "--weight",
+      "--zone",
+      "--zone-raw-dn",
+      "--zone-type",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "add genericAll": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "add gmsaGroup": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "add groupMember": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "add rbcd": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "add shadowCredentials": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "--stealth",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--path",
+      "--stealth",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "add uac": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-f",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "add user": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--no-password",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--lifetime",
+      "--no-password",
+      "--ou",
+      "--uac",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "get": {
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": [
+      "bloodhound",
+      "children",
+      "dnsDump",
+      "membership",
+      "object",
+      "search",
+      "trusts",
+      "writable"
+     ]
+    },
+    "get bloodhound": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "--transitive",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--path",
+      "--transitive",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "get children": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--direct",
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--direct",
+      "--help",
+      "--otype",
+      "--target",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "get dnsDump": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--no-detail",
+      "--secure",
+      "--transitive",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--no-detail",
+      "--transitive",
+      "--zone",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "get membership": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--no-recurse",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--no-recurse",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "get object": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--raw",
+      "--resolve-sd",
+      "--secure",
+      "--transitive",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--attr",
+      "--help",
+      "--raw",
+      "--resolve-sd",
+      "--transitive",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "get search": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--raw",
+      "--resolve-sd",
+      "--secure",
+      "--transitive",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--attr",
+      "--base",
+      "--filter",
+      "--help",
+      "--raw",
+      "--resolve-sd",
+      "--transitive",
+      "-c",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "get trusts": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "--transitive",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--transitive",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "get writable": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--bh",
+      "--detail",
+      "--exclude-del",
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "--transitive",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--bh",
+      "--detail",
+      "--exclude-del",
+      "--help",
+      "--otype",
+      "--partition",
+      "--right",
+      "--transitive",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "msldap": {
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "remove": {
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": [
+      "dcsync",
+      "dnsRecord",
+      "genericAll",
+      "groupMember",
+      "object",
+      "rbcd",
+      "shadowCredentials",
+      "uac"
+     ]
+    },
+    "remove dcsync": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "remove dnsRecord": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--dnstype",
+      "--help",
+      "--port",
+      "--preference",
+      "--priority",
+      "--ttl",
+      "--weight",
+      "--zone",
+      "--zone-raw-dn",
+      "--zone-type",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "remove genericAll": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "remove groupMember": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "remove object": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "remove rbcd": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "remove shadowCredentials": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--key",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "remove uac": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-f",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "set": {
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": [
+      "object",
+      "owner",
+      "password",
+      "restore"
+     ]
+    },
+    "set object": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--b64",
+      "--bak",
+      "--gc",
+      "--help",
+      "--json",
+      "--raw",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--b64",
+      "--bak",
+      "--help",
+      "--raw",
+      "-h",
+      "-v"
+     ],
+     "subcommands": []
+    },
+    "set owner": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "set password": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "--stealth",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--oldpass",
+      "--stealth",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "set restore": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--gc",
+      "--help",
+      "--json",
+      "--secure",
+      "-h",
+      "-s"
+     ],
+     "loose": [
+      "--certificate",
+      "--kerberos",
+      "-c",
+      "-k"
+     ],
+     "options": [
+      "--help",
+      "--newName",
+      "--newParent",
+      "-h"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-11-10 (c295098)"
+  },
+  "coercer": {
+   "help": {
+    "": {
+     "options": [
+      "--debug",
+      "--disable-escape-codes",
+      "--help",
+      "--verbose",
+      "-h",
+      "-v"
+     ],
+     "subcommands": [
+      "coerce",
+      "fuzz",
+      "scan"
+     ]
+    },
+    "coerce": {
+     "options": [
+      "--always-continue",
+      "--auth-type",
+      "--dc-ip",
+      "--dce-port",
+      "--dce-ports",
+      "--debug",
+      "--delay",
+      "--disable-escape-codes",
+      "--domain",
+      "--filter-method-name",
+      "--filter-pipe-name",
+      "--filter-protocol-name",
+      "--filter-transport-name",
+      "--hashes",
+      "--help",
+      "--http-port",
+      "--interface",
+      "--ip-address",
+      "--listener-ip",
+      "--log-file",
+      "--minimum-log-level",
+      "--no-pass",
+      "--password",
+      "--path-ip",
+      "--smb-port",
+      "--target-ip",
+      "--targets-file",
+      "--username",
+      "--verbose",
+      "-I",
+      "-d",
+      "-f",
+      "-h",
+      "-i",
+      "-l",
+      "-p",
+      "-t",
+      "-u",
+      "-v"
+     ],
+     "subcommands": []
+    },
+    "fuzz": {
+     "options": [
+      "--auth-type",
+      "--dc-ip",
+      "--dce-port",
+      "--dce-ports",
+      "--debug",
+      "--delay",
+      "--disable-escape-codes",
+      "--domain",
+      "--export-json",
+      "--export-sqlite",
+      "--export-xlsx",
+      "--filter-method-name",
+      "--filter-pipe-name",
+      "--filter-protocol-name",
+      "--filter-transport-name",
+      "--hashes",
+      "--help",
+      "--http-port",
+      "--interface",
+      "--ip-address",
+      "--log-file",
+      "--max-http-port",
+      "--min-http-port",
+      "--minimum-log-level",
+      "--no-pass",
+      "--only-known-exploit-paths",
+      "--password",
+      "--path-ip",
+      "--smb-port",
+      "--target-ip",
+      "--targets-file",
+      "--username",
+      "--verbose",
+      "-I",
+      "-d",
+      "-f",
+      "-h",
+      "-i",
+      "-p",
+      "-t",
+      "-u",
+      "-v"
+     ],
+     "subcommands": []
+    },
+    "scan": {
+     "options": [
+      "--auth-type",
+      "--dc-ip",
+      "--dce-port",
+      "--dce-ports",
+      "--debug",
+      "--delay",
+      "--disable-escape-codes",
+      "--domain",
+      "--export-json",
+      "--export-sqlite",
+      "--export-xlsx",
+      "--filter-method-name",
+      "--filter-pipe-name",
+      "--filter-protocol-name",
+      "--filter-transport-name",
+      "--hashes",
+      "--help",
+      "--http-port",
+      "--interface",
+      "--ip-address",
+      "--log-file",
+      "--max-http-port",
+      "--min-http-port",
+      "--minimum-log-level",
+      "--no-pass",
+      "--password",
+      "--path-ip",
+      "--smb-port",
+      "--stop-on-ntlm-auth",
+      "--target-ip",
+      "--targets-file",
+      "--username",
+      "--verbose",
+      "-I",
+      "-d",
+      "-f",
+      "-h",
+      "-i",
+      "-p",
+      "-t",
+      "-u",
+      "-v"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-12-03 (d1afe9d)"
+  },
+  "dnstool": {
+   "help": {
+    "": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--allow-multiple",
+      "--forest",
+      "--help",
+      "--kerberos",
+      "--legacy",
+      "--print-zones",
+      "--print-zones-dn",
+      "--tcp",
+      "-force-ssl",
+      "-h",
+      "-k"
+     ],
+     "loose": [],
+     "options": [
+      "--action",
+      "--allow-multiple",
+      "--data",
+      "--forest",
+      "--help",
+      "--kerberos",
+      "--legacy",
+      "--password",
+      "--print-zones",
+      "--print-zones-dn",
+      "--record",
+      "--tcp",
+      "--ttl",
+      "--type",
+      "--user",
+      "--zone",
+      "-a",
+      "-aesKey",
+      "-d",
+      "-dc-ip",
+      "-dns-ip",
+      "-force-ssl",
+      "-h",
+      "-k",
+      "-p",
+      "-port",
+      "-r",
+      "-t",
+      "-u"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-10-23 (dd22943)"
+  },
+  "gMSADumper.py": {
+   "help": {
+    "": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--help",
+      "--kerberos",
+      "-h",
+      "-k"
+     ],
+     "loose": [],
+     "options": [
+      "--domain",
+      "--help",
+      "--kerberos",
+      "--ldapserver",
+      "--password",
+      "--username",
+      "-d",
+      "-h",
+      "-k",
+      "-l",
+      "-p",
+      "-u"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2024-02-12 (e03187c)"
+  },
+  "getnthash.py": {
+   "help": {
+    "": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--help",
+      "-debug",
+      "-doKeyList",
+      "-h"
+     ],
+     "loose": [],
+     "options": [
+      "--help",
+      "-dc-ip",
+      "-debug",
+      "-doKeyList",
+      "-h",
+      "-key"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2025-01-03 (0f0cfa5)"
+  },
+  "gettgtpkinit.py": {
+   "help": {
+    "": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--help",
+      "--verbose",
+      "-h",
+      "-v"
+     ],
+     "loose": [],
+     "options": [
+      "--help",
+      "--verbose",
+      "-cert-pem",
+      "-cert-pfx",
+      "-dc-ip",
+      "-h",
+      "-key-pem",
+      "-pfx-base64",
+      "-pfx-pass",
+      "-v"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2025-01-03 (0f0cfa5)"
+  },
+  "kerbrute": {
+   "help": {
+    "": {
+     "options": [
+      "--dc",
+      "--delay",
+      "--domain",
+      "--downgrade",
+      "--hash-file",
+      "--help",
+      "--output",
+      "--safe",
+      "--threads",
+      "--verbose",
+      "-d",
+      "-h",
+      "-o",
+      "-t",
+      "-v"
+     ],
+     "subcommands": [
+      "bruteforce",
+      "bruteuser",
+      "help",
+      "passwordspray",
+      "userenum",
+      "version"
+     ]
+    },
+    "bruteforce": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--downgrade",
+      "--help",
+      "--safe",
+      "--user-as-pass",
+      "--verbose",
+      "-h",
+      "-v"
+     ],
+     "loose": [],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "bruteuser": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--downgrade",
+      "--help",
+      "--safe",
+      "--user-as-pass",
+      "--verbose",
+      "-h",
+      "-v"
+     ],
+     "loose": [],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "passwordspray": {
+     "options": [
+      "--help",
+      "--user-as-pass",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "userenum": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--downgrade",
+      "--help",
+      "--safe",
+      "--user-as-pass",
+      "--verbose",
+      "-h",
+      "-v"
+     ],
+     "loose": [],
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    },
+    "version": {
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2020-11-16 (9cfb81e)"
+  },
+  "krbrelayx": {
+   "help": {
+    "": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--adcs",
+      "--delegate-access",
+      "--dump-adcs",
+      "--dump-gmsa",
+      "--dump-laps",
+      "--enum-local-admins",
+      "--help",
+      "--ipv6",
+      "--no-acl",
+      "--no-da",
+      "--no-dump",
+      "--no-validate-privs",
+      "--sid",
+      "-6",
+      "-debug",
+      "-h",
+      "-no-smb2support",
+      "-w"
+     ],
+     "loose": [
+      "--add-computer"
+     ],
+     "options": [
+      "--adcs",
+      "--add-computer",
+      "--altname",
+      "--delegate-access",
+      "--dump-adcs",
+      "--dump-gmsa",
+      "--dump-laps",
+      "--enum-local-admins",
+      "--escalate-user",
+      "--format",
+      "--help",
+      "--interface-ip",
+      "--ipv6",
+      "--krbhexpass",
+      "--krbpass",
+      "--krbsalt",
+      "--lootdir",
+      "--no-acl",
+      "--no-da",
+      "--no-dump",
+      "--no-validate-privs",
+      "--sid",
+      "--target",
+      "--template",
+      "--victim",
+      "--wpad-auth-num",
+      "--wpad-host",
+      "-6",
+      "-aesKey",
+      "-c",
+      "-codec",
+      "-dc-ip",
+      "-debug",
+      "-e",
+      "-f",
+      "-h",
+      "-hashes",
+      "-hp",
+      "-ip",
+      "-l",
+      "-no-smb2support",
+      "-p",
+      "-r",
+      "-s",
+      "-t",
+      "-tf",
+      "-v",
+      "-w",
+      "-wa",
+      "-wh"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-10-23 (dd22943)"
+  },
+  "ligolo-agent": {
+   "help": {
+    "": {
+     "options": [
+      "--accept-fingerprint",
+      "--bind",
+      "--connect",
+      "--help",
+      "--ignore-cert",
+      "--proxy",
+      "--reconnect",
+      "--reconnect-delay",
+      "--reconnect-timeout",
+      "--retry",
+      "--retry-delay",
+      "--ua",
+      "--v",
+      "--version",
+      "-accept-fingerprint",
+      "-bind",
+      "-connect",
+      "-h",
+      "-ignore-cert",
+      "-proxy",
+      "-reconnect",
+      "-reconnect-delay",
+      "-reconnect-timeout",
+      "-retry",
+      "-retry-delay",
+      "-ua",
+      "-v",
+      "-version"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-12-04 (74c7afc)"
+  },
+  "ligolo-proxy": {
+   "help": {
+    "": {
+     "options": [
+      "--allow-domains",
+      "--api-laddr",
+      "--autocert",
+      "--certfile",
+      "--config",
+      "--cpuprofile",
+      "--daemon",
+      "--help",
+      "--history",
+      "--keyfile",
+      "--laddr",
+      "--max-inflight",
+      "--memprofile",
+      "--nobanner",
+      "--selfcert",
+      "--selfcert-cache",
+      "--selfcert-domain",
+      "--v",
+      "--version",
+      "-allow-domains",
+      "-api-laddr",
+      "-autocert",
+      "-certfile",
+      "-config",
+      "-cpuprofile",
+      "-daemon",
+      "-h",
+      "-history",
+      "-keyfile",
+      "-laddr",
+      "-max-inflight",
+      "-memprofile",
+      "-nobanner",
+      "-selfcert",
+      "-selfcert-cache",
+      "-selfcert-domain",
+      "-v",
+      "-version"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-12-04 (74c7afc)"
+  },
+  "petitpotam": {
+   "help": {
+    "": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--help",
+      "-h",
+      "-k",
+      "-no-pass"
+     ],
+     "loose": [],
+     "options": [
+      "--domain",
+      "--help",
+      "--password",
+      "--username",
+      "-d",
+      "-dc-ip",
+      "-h",
+      "-hashes",
+      "-k",
+      "-no-pass",
+      "-p",
+      "-pipe",
+      "-target-ip",
+      "-u"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2024-08-15 (c5d5221)"
+  },
+  "printerbug": {
+   "help": {
+    "": {
+     "args": [
+      2,
+      2
+     ],
+     "flags": [
+      "--help",
+      "--verbose",
+      "-h",
+      "-k",
+      "-no-pass",
+      "-no-ping"
+     ],
+     "loose": [
+      "-port"
+     ],
+     "options": [
+      "--help",
+      "--verbose",
+      "-dc-ip",
+      "-h",
+      "-hashes",
+      "-k",
+      "-no-pass",
+      "-no-ping",
+      "-port",
+      "-target-file",
+      "-target-ip",
+      "-timeout"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-10-23 (dd22943)"
+  },
+  "privexchange.py": {
+   "help": {
+    "": {
+     "args": [
+      1,
+      1
+     ],
+     "flags": [
+      "--debug",
+      "--help",
+      "--no-ssl",
+      "-h"
+     ],
+     "loose": [],
+     "options": [
+      "--attacker-host",
+      "--attacker-page",
+      "--attacker-port",
+      "--debug",
+      "--domain",
+      "--exchange-port",
+      "--exchange-version",
+      "--hashes",
+      "--help",
+      "--no-ssl",
+      "--password",
+      "--user",
+      "-ah",
+      "-ap",
+      "-d",
+      "-ev",
+      "-h",
+      "-p",
+      "-u"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2020-01-23 (3a6dea3)"
+  },
+  "pxethiefy.py": {
+   "help": {
+    "": {
+     "options": [
+      "--help",
+      "-h"
+     ],
+     "subcommands": [
+      "decrypt",
+      "explore"
+     ]
+    },
+    "decrypt": {
+     "options": [
+      "--help",
+      "--media-file",
+      "--password",
+      "-f",
+      "-h",
+      "-p"
+     ],
+     "subcommands": []
+    },
+    "explore": {
+     "options": [
+      "--address",
+      "--help",
+      "--interface",
+      "-a",
+      "-h",
+      "-i"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-07-18 (33801de)"
+  },
+  "pywhisker.py": {
+   "help": {
+    "": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--help",
+      "--kerberos",
+      "--no-pass",
+      "--quiet",
+      "--use-ldaps",
+      "--use-schannel",
+      "--verbose",
+      "-h",
+      "-k",
+      "-q",
+      "-v"
+     ],
+     "loose": [
+      "--action",
+      "-a"
+     ],
+     "options": [
+      "--action",
+      "--aes-key",
+      "--certfile",
+      "--dc-host",
+      "--dc-ip",
+      "--device-id",
+      "--domain",
+      "--export",
+      "--filename",
+      "--hashes",
+      "--help",
+      "--kerberos",
+      "--keyfile",
+      "--no-pass",
+      "--password",
+      "--pfx-password",
+      "--quiet",
+      "--target",
+      "--target-domain",
+      "--target-list",
+      "--use-ldaps",
+      "--use-schannel",
+      "--user",
+      "--verbose",
+      "-D",
+      "-H",
+      "-P",
+      "-a",
+      "-crt",
+      "-d",
+      "-e",
+      "-f",
+      "-h",
+      "-k",
+      "-key",
+      "-p",
+      "-q",
+      "-t",
+      "-td",
+      "-tl",
+      "-u",
+      "-v"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-12-10 (76d7e5d)"
+  },
+  "targetedKerberoast.py": {
+   "help": {
+    "": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--help",
+      "--kerberos",
+      "--no-abuse",
+      "--no-pass",
+      "--only-abuse",
+      "--quiet",
+      "--use-ldaps",
+      "--verbose",
+      "-h",
+      "-k",
+      "-q",
+      "-v"
+     ],
+     "loose": [],
+     "options": [
+      "--aes-key",
+      "--dc-host",
+      "--dc-ip",
+      "--domain",
+      "--hashes",
+      "--help",
+      "--kerberos",
+      "--no-abuse",
+      "--no-pass",
+      "--only-abuse",
+      "--output-file",
+      "--output-format",
+      "--password",
+      "--quiet",
+      "--request-user",
+      "--target-domain",
+      "--use-ldaps",
+      "--user",
+      "--users-file",
+      "--verbose",
+      "-D",
+      "-H",
+      "-U",
+      "-d",
+      "-f",
+      "-h",
+      "-k",
+      "-o",
+      "-p",
+      "-q",
+      "-u",
+      "-v"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2026-12-08 (5857fb4)"
+  },
+  "windapsearch": {
+   "help": {
+    "": {
+     "options": [
+      "--all",
+      "--attrs",
+      "--base",
+      "--bindDN",
+      "--computers",
+      "--dc",
+      "--debug",
+      "--domain",
+      "--filter",
+      "--full",
+      "--group",
+      "--hash",
+      "--help",
+      "--ignore-display-filters",
+      "--interactive",
+      "--json",
+      "--module",
+      "--ntlm",
+      "--output",
+      "--page-size",
+      "--password",
+      "--port",
+      "--proxy",
+      "--recursive",
+      "--search",
+      "--secure",
+      "--username",
+      "--users",
+      "--verbose",
+      "--version",
+      "-d",
+      "-g",
+      "-h",
+      "-i",
+      "-j",
+      "-m",
+      "-o",
+      "-p",
+      "-r",
+      "-s",
+      "-u",
+      "-v"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2021-03-25 (ed05587)"
+  },
+  "windapsearch.py": {
+   "help": {
+    "": {
+     "args": [
+      0,
+      0
+     ],
+     "flags": [
+      "--admin-objects",
+      "--computers",
+      "--da",
+      "--full",
+      "--functionality",
+      "--gpos",
+      "--groups",
+      "--help",
+      "--privileged-users",
+      "--resolve",
+      "--unconstrained-computers",
+      "--unconstrained-users",
+      "--user-spns",
+      "--users",
+      "-C",
+      "-G",
+      "-PU",
+      "-U",
+      "-h",
+      "-r"
+     ],
+     "loose": [],
+     "options": [
+      "--admin-objects",
+      "--attrs",
+      "--computers",
+      "--custom",
+      "--da",
+      "--dc-ip",
+      "--domain",
+      "--full",
+      "--functionality",
+      "--gpos",
+      "--groups",
+      "--help",
+      "--lookup",
+      "--members",
+      "--output",
+      "--password",
+      "--privileged-users",
+      "--resolve",
+      "--search",
+      "--unconstrained-computers",
+      "--unconstrained-users",
+      "--user",
+      "--user-spns",
+      "--users",
+      "-C",
+      "-G",
+      "-PU",
+      "-U",
+      "-d",
+      "-h",
+      "-l",
+      "-m",
+      "-o",
+      "-p",
+      "-r",
+      "-s",
+      "-u"
+     ],
+     "subcommands": []
+    }
+   },
+   "version": "2020-05-24 (7724ec4)"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+body { width: 1180px; padding: 34px 36px 36px; }
+ol { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 22px; }
+li { position: relative; }
+h2 { display: flex; align-items: baseline; gap: 9px; margin-bottom: 16px; }
+h2 span { color: var(--soft); font-size: 17px; }
+.strip { height: 58px; display: flex; gap: 4px; align-items: flex-start; padding-top: 6px; border-bottom: 1px solid var(--line); margin-right: -22px; }
+li:last-child .strip { margin-right: 0; }
+i { height: 28px; }
+i.new { background: none; border: 1.5px solid var(--quiet); }
+i.none { background: var(--doubt); height: 14px; margin-top: 14px; }
+i.broken { background: var(--broken); height: 22px; margin-top: 21px; }
+i.kept { background: none; border: 1.5px solid var(--doubt); height: 14px; margin-top: 14px; }
+p { margin-top: 16px; color: var(--soft); font-size: 15.5px; line-height: 1.45; }
+p code { font-size: 14px; color: var(--ink); }
+li::after { content: ""; position: absolute; left: 0; top: 91px; width: 9px; height: 9px; border-radius: 50%; background: var(--ink); }
+</style>
+<ol id="steps"></ol>
+<script>
+const MARKS = ["nnnnnnnnnnnnnn", "hhhbhhnhhbhhuh".replace("n", "u"), "hhhhhhuhbhhhuh", "hhhhhhkhhhhhkh", "hhhhhhkhhhhhkh"];
+const KIND = { n: "new", h: "help", b: "broken", u: "none", k: "kept" };
+window.load = (steps) => steps.forEach(([title, text], n) => {
+  const li = document.createElement("li"), h = document.createElement("h2"), num = document.createElement("span"), strip = document.createElement("div"), p = document.createElement("p");
+  num.textContent = n + 1; h.append(num, title); strip.className = "strip";
+  for (const c of MARKS[n]) { const m = document.createElement("i"); m.className = KIND[c]; strip.append(m); }
+  text.split(/(`[^`]+`)/).forEach((s) => { if (s[0] === "`") { const c = document.createElement("code"); c.textContent = s.slice(1, -1); p.append(c); } else p.append(s); });
+  li.append(h, strip, p); document.getElementById("steps").append(li);
+});
+</script>

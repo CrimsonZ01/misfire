@@ -1,0 +1,53 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:                      # 3.9 is the oldest that has to work, and the newest runners no longer carry it
+          - {os: ubuntu-latest, python: "3.13"}
+          - {os: ubuntu-24.04, python: "3.9"}
+          - {os: windows-latest, python: "3.13"}
+          - {os: windows-latest, python: "3.9"}
+          - {os: macos-latest, python: "3.13"}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests
+        run: python -m unittest discover -s tests -t tests
+      - name: The planted notes match the clean ones
+        run: python examples/orchard/plant.py --check
+      - name: The clean notes have no findings
+        run: python plugin/scripts/misfire.py --root examples/orchard/clean check
+  plugin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Claude Code accepts the plugin and its catalogue
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          claude plugin validate --strict ./plugin
+          claude plugin validate --strict .
+  scripts:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: PowerShell syntax
+        shell: powershell
+        run: |
+          $bad = 0
+          Get-ChildItem plugin -Recurse -Filter *.ps1 | ForEach-Object {
+            $errors = $null; $tokens = $null
+            [void][Management.Automation.Language.Parser]::ParseFile($_.FullName, [ref]$tokens, [ref]$errors)
+            $errors | ForEach-Object { $bad++; Write-Output "$($_.Extent.File):$($_.Extent.StartLineNumber) $($_.Message)" }
+          }
+          exit $bad

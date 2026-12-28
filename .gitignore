@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# What Misfire leaves behind when it runs on the examples
+examples/**/.misfire/.gitignore
+examples/**/.misfire/*/backups/
+examples/**/.misfire/*/review/
+examples/**/.misfire/*/report.html
+examples/**/.misfire/*/state.json
+examples/**/.misfire/*/accepted.json
+examples/**/.misfire/*/evidence.json

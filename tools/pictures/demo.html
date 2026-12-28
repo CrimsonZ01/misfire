@@ -1,0 +1,101 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+:root { --page: #1f2230; --card: #262a38; --ink: #eceef5; --soft: #a7adc2; --line: #3b4054; --help: #5a9bd8; --doubt: #c19417; --broken: #df5a6b; --quiet: #565c73; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1120px; height: 630px; overflow: hidden; background: var(--page); color: var(--ink); font: 15px/1.45 "Segoe UI Variable Text", "Segoe UI", sans-serif; position: relative; }
+body > * { position: absolute; }
+#bar { left: 40px; right: 40px; top: 28px; display: flex; align-items: center; gap: 12px; color: var(--soft); font-size: 16px; }
+#bar svg { width: 32px; height: 32px; }
+#bar b { font: 600 20px Bahnschrift; color: var(--ink); padding-right: 12px; border-right: 1px solid var(--line); }
+h1 { left: 40px; font: 600 34px/1.15 Bahnschrift; letter-spacing: -.01em; }
+.item { left: 40px; right: 40px; height: 38px; }
+.cmd { position: absolute; left: 40px; top: 5px; font: 15.5px/28px "Cascadia Mono", Consolas, monospace; white-space: pre; }
+.cmd u { text-decoration: none; color: var(--broken); border-bottom: 2px solid var(--broken); padding-bottom: 1px; }
+.why { position: absolute; left: 40px; top: 33px; color: var(--soft); font-size: 15px; white-space: nowrap; }
+.why code { font: 14px "Cascadia Mono", monospace; color: var(--ink); }
+.why b { color: var(--broken); font-weight: 600; }
+.why.doubt b { color: var(--doubt); }
+.mark { z-index: 2; border-radius: 1.5px; background: var(--help); }
+.none { background: var(--doubt); } .broken { background: var(--broken); } .system { background: var(--quiet); }
+.name { left: 72px; width: 230px; height: 20px; }
+.name i { font: 600 15px Bahnschrift; color: var(--soft); display: inline-block; width: 24px; }
+.state { right: 60px; color: var(--soft); font-size: 14px; }
+.state.closed { color: #5dbb8f; font-weight: 600; }
+.rule { left: 60px; right: 60px; height: 1px; background: var(--line); }
+#card { left: 40px; right: 40px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+#foot { left: 40px; bottom: 24px; color: var(--soft); font-size: 14.5px; }
+</style>
+<div id="bar"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2b2f42"/><path d="M7 9.5 13.5 16 7 22.5" fill="none" stroke="#f3f4f8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g fill="#e2b93b"><circle cx="18.6" cy="16" r="2.4"/><circle cx="23.6" cy="16" r="1.6" opacity=".75"/><circle cx="27.3" cy="16" r="1" opacity=".5"/></g></svg><b>Misfire</b><span id="file"></span></div>
+<script>
+"use strict";
+const el = (cls, parent = document.body, tag = "div") => { const n = document.createElement(tag); n.className = cls; parent.append(n); return n; };
+const ease = (x) => { x = Math.max(0, Math.min(1, x)); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = (x) => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
+const FIRST = .7, OK = .5, BAD = 1.55, FLY = 1.1;
+let D, items = [], rest = [], names = [], card, title, foot, start2, total;
+const shape = { help: [0, 1], ran: [0, 1], docs: [0, 1], labelled: [.45, .5], none: [.45, .5], broken: [.62, .78], system: [.72, .18] };   // top and height, as parts of the tick
+
+window.load = (data) => {
+  D = data;
+  document.getElementById("file").textContent = D.file;
+  let t = FIRST, y = 92;
+  for (const it of D.items) {
+    const box = el("item"), cmd = el("cmd", box);
+    const at = it.bad ? it.text.indexOf(it.bad) : -1;
+    if (at < 0) cmd.textContent = it.text;
+    else { cmd.append(it.text.slice(0, at)); const u = el("", cmd, "u"); u.textContent = it.bad; cmd.append(it.text.slice(at + it.bad.length)); it.u = u; }
+    if (it.why) {
+      const why = el("why" + (it.kind === "none" ? " doubt" : ""), box);
+      it.why.split(/(`[^`]+`)/).forEach((p) => { if (/^`/.test(p)) el("", why, "code").textContent = p.slice(1, -1); else why.append(p); });
+      it.whyBox = why;
+    }
+    it.t = t; it.mark = el("mark " + it.kind); it.box = box;
+    t += it.why ? BAD : OK;
+  }
+  start2 = t + .6;
+  card = el("", document.body); card.id = "card";
+  title = el("", document.body, "h1"); title.textContent = D.headline; title.style.top = "92px"; title.style.maxWidth = "1000px";
+  foot = el("", document.body); foot.id = "foot"; foot.textContent = D.foot;
+  const top = 186, step = 43.5;
+  Object.assign(card.style, { top: top + "px", height: step * D.modules.length + 6 + "px" });
+  D.modules.forEach((m, r) => {
+    const yy = top + 3 + r * step;
+    if (r) { const l = el("rule"); l.style.top = yy + "px"; names.push(l); }
+    const n = el("name"); el("", n, "i").textContent = m.number; n.append(m.title); n.style.top = yy + 11 + "px"; names.push(n);
+    const s = el("state " + m.state); s.textContent = m.stateName; s.style.top = yy + 12 + "px"; names.push(s);
+    m.marks.forEach(([line, kind], i) => {
+      const x = 312 + i * 13, spot = { x, y: yy + 9, w: 9.5, h: 23 };
+      const mine = D.items.find((it) => it.line === line);
+      if (mine) { mine.to = spot; mine.order = i; return; }
+      const k = el("mark " + kind); rest.push({ mark: k, kind, spot, wait: r * .05 + i * .018 });
+    });
+  });
+  total = start2 + FLY + 3.9;
+  return total;
+};
+const put = (node, kind, spot, grow = 1, drop = 0) => {
+  const [a, b] = shape[kind], h = spot.h * b * grow;
+  node.style.cssText = `left:${spot.x}px;top:${spot.y + spot.h * a + (kind === "broken" ? drop : spot.h * b - h)}px;width:${spot.w}px;height:${Math.max(0, h)}px`;
+};
+window.seek = (t) => {
+  const p2 = ease((t - start2) / FLY);
+  let y = 92;
+  for (const it of D.items) {
+    const open = it.why ? out((t - it.t - .25) / .35) : 0, hit = out((t - it.t) / .3);
+    it.box.style.top = y + "px";
+    it.box.style.opacity = (t < it.t ? .42 : 1) * (1 - ease((t - start2 + .25) / .5));
+    if (it.whyBox) { it.whyBox.style.opacity = open; it.whyBox.style.transform = `translateY(${(1 - open) * -6}px)`; }
+    if (it.u) it.u.style.cssText = t < it.t ? "color:inherit;border-color:transparent" : "";
+    const from = { x: 50, y: y + 7, w: 9.5, h: 23 }, to = it.to, q = ease((t - start2 - it.order * .012) / FLY);
+    const spot = { x: from.x + (to.x - from.x) * q, y: from.y + (to.y - from.y) * q, w: 9.5, h: 23 };
+    put(it.mark, it.kind, spot, hit, it.kind === "broken" ? (1 - hit) * -14 : 0);
+    it.mark.style.opacity = t < it.t ? 0 : 1;
+    y += 40 + (it.why ? 27 * open : 0);
+  }
+  for (const r of rest) { const g = out((t - start2 - .35 - r.wait) / .45); put(r.mark, r.kind, r.spot, g); r.mark.style.opacity = g; }
+  for (const n of [card, ...names]) n.style.opacity = p2;
+  title.style.opacity = foot.style.opacity = out((t - start2 - .7) / .5);
+  title.style.transform = `translateY(${(1 - out((t - start2 - .7) / .5)) * 8}px)`;
+};
+</script>

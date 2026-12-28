@@ -1,0 +1,44 @@
+[
+ {"en": "Domain", "es": "Dominio", "rows": [
+  ["DOMAIN", {"en": "Domain being worked on", "es": "Dominio sobre el que se trabaja"}, "FQDN", "north.example", ["NETBIOS", "DOMAIN_DN"]],
+  ["NETBIOS", {"en": "Short name of the domain", "es": "Nombre corto del dominio"}, {"en": "short name, up to 15 characters", "es": "nombre corto, máx. 15 caracteres"}, "NORTH", ["DOMAIN"]],
+  ["DOMAIN_DN", {"en": "The domain in LDAP format. It already has every DC=", "es": "El dominio en formato LDAP. Ya incluye todos los DC="}, "DN", "DC=north,DC=example", ["DOMAIN"]],
+  ["DOMAIN_SID", {"en": "SID of the domain, without the RID", "es": "SID del dominio, sin RID"}, "SID", "S-1-5-21-1111111111-2222222222-3333333333", []],
+  ["GROUP", {"en": "Group that is read or changed", "es": "Grupo que se consulta o se modifica"}, {"en": "group name", "es": "nombre del grupo"}, "Example-Support", []]
+ ]},
+ {"en": "Machines", "es": "Equipos", "rows": [
+  ["DC", {"en": "Domain controller", "es": "Controlador de dominio"}, {"en": "short name, without $", "es": "nombre corto, sin $"}, "KDCNORTH", ["DC_FQDN", "DC_IP"]],
+  ["DC_FQDN", {"en": "The same controller by its full name: Kerberos and LDAPS need it", "es": "El mismo controlador por nombre completo: lo exigen Kerberos y LDAPS"}, "FQDN", "kdcnorth.north.example", ["DC", "DC_IP"]],
+  ["DC_IP", {"en": "The same controller by address", "es": "El mismo controlador por dirección"}, "IP", "192.0.2.10", ["DC_FQDN"]],
+  ["RHOST", {"en": "Remote machine the command connects to", "es": "Equipo remoto al que se conecta el comando"}, "IP", "192.0.2.40", ["DC_IP", "TARGET_IP"]],
+  ["HOST", {"en": "Machine by its short name", "es": "Equipo por su nombre corto"}, {"en": "short name, without $", "es": "nombre corto, sin $"}, "DESK40", ["RHOST"]],
+  ["TARGET_IP", {"en": "Final target of a chain", "es": "Objetivo final de una cadena"}, "IP", "192.0.2.50", ["RHOST"]],
+  ["PIVOT_IP", {"en": "Pivot, as seen from the attacker", "es": "Pivote, visto desde el atacante"}, "IP", "192.0.2.90", []]
+ ]},
+ {"en": "Accounts", "es": "Cuentas", "rows": [
+  ["USER", {"en": "Account you control: the one that logs in and runs the command", "es": "Cuenta controlada: la que autentica y ejecuta el comando"}, {"en": "account name, without the domain", "es": "nombre de la cuenta, sin el dominio"}, "u.example", ["TARGET_USER"]],
+  ["TARGET_USER", {"en": "Account the command acts on: read, changed or impersonated", "es": "Cuenta sobre la que actúa el comando: se consulta, modifica o suplanta"}, {"en": "account name, without the domain", "es": "nombre de la cuenta, sin el dominio"}, "t.example", ["USER"]],
+  ["SVC_USER", {"en": "Service account, with an SPN", "es": "Cuenta de servicio, con SPN"}, "sAMAccountName", "svc-example", ["USER"]],
+  ["ADMIN", {"en": "Account with administrator rights, already obtained", "es": "Cuenta con privilegios de administración ya obtenida"}, "sAMAccountName", "adm.example", ["USER"]],
+  ["COMPUTER", {"en": "Computer account created or controlled by the attacker", "es": "Cuenta de equipo que crea o controla el atacante"}, {"en": "name without $; write the $ outside", "es": "nombre sin $; el $ se escribe fuera"}, "NEWPC", ["HOST"]]
+ ]},
+ {"en": "Credentials", "es": "Credenciales", "rows": [
+  ["PASS", {"en": "Password of `<USER>`", "es": "Contraseña de `<USER>`"}, {"en": "text", "es": "texto"}, "Example-Key-1", ["NEW_PASS"]],
+  ["NEW_PASS", {"en": "New password set by the attacker", "es": "Contraseña nueva que fija el atacante"}, {"en": "text", "es": "texto"}, "New-Key-1", ["PASS"]],
+  ["HASH", {"en": "NT hash of the account that logs in", "es": "Hash NT de la cuenta que autentica"}, {"en": "NT, 32 hex digits, without the LM half", "es": "NT, 32 hex, sin la parte LM"}, "00112233445566778899aabbccddeeff", ["HASH_FILE"]],
+  ["HASH_FILE", {"en": "File with the hash to crack", "es": "Fichero con el hash que se va a romper"}, {"en": "file name", "es": "nombre de fichero"}, "hash-example.txt", ["HASH"]],
+  ["CCACHE", {"en": "Kerberos credential cache", "es": "Caché de credenciales Kerberos"}, {"en": "file, with extension", "es": "fichero, con extensión"}, "u.example.ccache", []]
+ ]},
+ {"en": "Network", "es": "Red", "rows": [
+  ["ATTACKER_IP", {"en": "Your machine, where the listeners are", "es": "Tu equipo, donde escuchan los listeners"}, "IP", "198.51.100.7", ["RHOST"]],
+  ["LPORT", {"en": "Port you listen on", "es": "Puerto en el que escuchas"}, {"en": "port", "es": "puerto"}, "4443", []],
+  ["IFACE", {"en": "Your network interface", "es": "Tu interfaz de red"}, {"en": "interface name", "es": "nombre de interfaz"}, "tun0", []],
+  ["SUBNET", {"en": "Network that is scanned", "es": "Red que se recorre"}, "CIDR", "192.0.2.0/24", ["INTERNAL_SUBNET"]],
+  ["INTERNAL_SUBNET", {"en": "Inner network reached through the pivot", "es": "Red interna a la que se llega por el pivote"}, "CIDR", "203.0.113.0/24", ["SUBNET"]]
+ ]},
+ {"en": "Files and shares", "es": "Ficheros y recursos", "rows": [
+  ["SHARE", {"en": "Shared folder", "es": "Carpeta compartida"}, {"en": "name, without the path", "es": "nombre, sin ruta"}, "Example-Share", []],
+  ["FILE", {"en": "Any file", "es": "Un fichero cualquiera"}, {"en": "name with extension", "es": "nombre con extensión"}, "notes-example.txt", ["PATH"]],
+  ["PATH", {"en": "Folder", "es": "Carpeta"}, {"en": "path, without a final slash", "es": "ruta, sin barra final"}, "/tmp/example", ["FILE"]]
+ ]}
+]

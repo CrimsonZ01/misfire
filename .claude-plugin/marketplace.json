@@ -1,0 +1,13 @@
+{
+  "name": "misfire",
+  "description": "Misfire: cybersecurity notes that get checked before you trust them",
+  "owner": { "name": "CrimsonZ01", "url": "https://github.com/CrimsonZ01" },
+  "plugins": [
+    {
+      "name": "misfire",
+      "source": "./plugin",
+      "description": "Write cybersecurity notes from your course material and writeups, and audit every command in them.",
+      "category": "learning"
+    }
+  ]
+}

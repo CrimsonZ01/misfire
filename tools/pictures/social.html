@@ -1,0 +1,23 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+body { width: 1280px; height: 640px; padding: 72px 80px; position: relative; overflow: hidden; }
+header { display: flex; align-items: center; gap: 24px; }
+svg { width: 92px; height: 92px; }
+h1 { font: 600 78px/1 Bahnschrift; letter-spacing: -.01em; }
+p { font: 600 41px/1.24 Bahnschrift; margin-top: 46px; max-width: 24em; text-wrap: balance; }
+#strip { position: absolute; left: 80px; right: 0; bottom: 74px; height: 120px; display: flex; gap: 9px; align-items: flex-start; }
+i { width: 17px; height: 66px; flex: none; border-radius: 3px; }
+i.none { background: var(--doubt); height: 33px; margin-top: 33px; }
+i.broken { background: var(--broken); height: 52px; margin-top: 50px; }
+</style>
+<header><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2b2f42"/><path d="M7 9.5 13.5 16 7 22.5" fill="none" stroke="#f3f4f8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g fill="#e2b93b"><circle cx="18.6" cy="16" r="2.4"/><circle cx="23.6" cy="16" r="1.6" opacity=".75"/><circle cx="27.3" cy="16" r="1" opacity=".5"/></g></svg><h1>Misfire</h1></header>
+<p id="text"></p>
+<div id="strip"></div>
+<script>
+window.load = (d) => {
+  document.getElementById("text").textContent = d.text;
+  for (const c of d.marks) { const m = document.createElement("i"); m.className = { h: "help", b: "broken", u: "none" }[c]; document.getElementById("strip").append(m); }
+};
+</script>

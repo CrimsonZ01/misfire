@@ -1,0 +1,19 @@
+{
+  "description": "Before every edit, checks that it does not touch a module that is already closed.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.sh\"",
+            "timeout": 20,
+            "onFailure": "continue"
+          }
+        ]
+      }
+    ]
+  }
+}
