@@ -25,20 +25,23 @@ If yours is organised in another way, `setup` lets you change the rules. A modul
 
 ## 1. Install it
 
-Inside Claude Code:
+From a terminal:
 
-```text
-/plugin install misfire --marketplace CrimsonZ01/misfire
+```bash
+claude plugin install misfire --marketplace CrimsonZ01/misfire
 ```
 
-If your version does not know `--marketplace`, or from a terminal, it takes two steps:
+If your version does not know `--marketplace`, it takes two steps:
 
 ```bash
 claude plugin marketplace add CrimsonZ01/misfire
 claude plugin install misfire@misfire
 ```
 
-To update it later: `claude plugin update misfire@misfire`.
+In the desktop app the `/plugin` command is not available. Go to **Customize → Plugins → Add → Add marketplace**, choose to add it from a
+repository, write `CrimsonZ01/misfire` and install Misfire. Anthropic explains [every step](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
+
+The commands show up in the sessions you open from then on. To update it from a terminal: `claude plugin update misfire@misfire`.
 
 ## 2. Create the notebook
 

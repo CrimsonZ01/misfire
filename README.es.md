@@ -19,13 +19,15 @@
 
 ## Instalación
 
-Dentro de [Claude Code](https://code.claude.com/docs/es/overview), con Python 3.9 o posterior en tu equipo:
+Con [Claude Code](https://code.claude.com/docs/es/overview) y Python 3.9 o posterior en tu equipo, desde una terminal:
 
-```text
-/plugin install misfire --marketplace CrimsonZ01/misfire
+```bash
+claude plugin install misfire --marketplace CrimsonZ01/misfire
 ```
 
-Después ábrelo en la carpeta de tu curso y ejecuta `/misfire:setup`. La [guía](docs/es/guia.md) lo explica paso a paso.
+En la aplicación de escritorio se hace con el ratón: **Customize → Plugins → Add → Add marketplace**, con `CrimsonZ01/misfire` como repositorio ([pasos oficiales, en inglés](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)).
+
+Después abre una sesión nueva en la carpeta de tu curso y ejecuta `/misfire:setup`. La [guía](docs/es/guia.md) lo explica paso a paso.
 
 ## Qué hace
 

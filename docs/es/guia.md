@@ -25,20 +25,23 @@ Si lo tienes organizado de otra forma, `setup` permite cambiar las reglas. Un m�
 
 ## 1. Instálalo
 
-Dentro de Claude Code:
+Desde una terminal:
 
-```text
-/plugin install misfire --marketplace CrimsonZ01/misfire
+```bash
+claude plugin install misfire --marketplace CrimsonZ01/misfire
 ```
 
-Si tu versión no conoce `--marketplace`, o desde una terminal, son dos pasos:
+Si tu versión no conoce `--marketplace`, son dos pasos:
 
 ```bash
 claude plugin marketplace add CrimsonZ01/misfire
 claude plugin install misfire@misfire
 ```
 
-Para actualizarlo más adelante: `claude plugin update misfire@misfire`.
+En la aplicación de escritorio, el comando `/plugin` no está disponible. Ve a **Customize → Plugins → Add → Add marketplace**, elige añadirlo
+desde un repositorio, escribe `CrimsonZ01/misfire` e instala Misfire. Anthropic explica [cada paso](https://support.claude.com/en/articles/13837440-use-plugins-in-claude), en inglés.
+
+Los comandos aparecen en las sesiones que abras a partir de entonces. Para actualizarlo desde una terminal: `claude plugin update misfire@misfire`.
 
 ## 2. Crea el cuaderno
 
